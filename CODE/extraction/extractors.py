@@ -4,8 +4,8 @@
   llm_alone  the LLM lists skills freely: no sentence, no span (E1 only, never stored)
   llm_prov   the LLM fills ontology slots per sentence and must quote its span;
              the provenance check drops anything unsupported
-  final      llm_prov with negated mentions removed and the cleanup in clean.py;
-             this is what the page uses
+  final      llm_prov + learned rules (rules.py), negated mentions removed;
+             this is what the graph and the app use
 
 Shared columns (DATA/README.md): doc_id, doc_type, sent_id, sentence, span,
 skill, vocab, extractor, confidence. Extra columns: canonical_id, span_start,
@@ -18,7 +18,7 @@ import pipeline
 
 from . import config, llm
 from .lexicon import Lexicon, skill_key
-from .provenance import GENERIC, check
+from .provenance import GENERIC, check, find_quote
 from .sentences import split
 
 BATCH_SENTENCES = 8
@@ -175,6 +175,55 @@ def extract_llm_alone(doc_id, doc_type, text, sentences=None):
     return out
 
 
+# "no experience with X", "have not used X": the person says the skill is missing. Deliberately
+# narrow: a plain "not" before the span also matches "including but not limited to X" and
+# "preferred, but not required", which state real skills (4 of 5 such hits on the gold set).
+NOT_HELD = re.compile(
+    r"\b(no|without|lack(s|ing)?( of)?)\s+([\w-]+\s+){0,2}(experience|knowledge|exposure|background|familiarity)\b[^.;]{0,40}$"
+    r"|\b(not|never|n't)\s+(yet\s+)?(familiar|experienced|proficient|used|worked|learned)\b[^.;]{0,40}$", re.I)
+
+
+def locate(name, text, lex):
+    """Where a listed skill is written in a sentence: the name itself, the name without generic
+    words ("Python programming" -> "Python"), or a skill-list alias of the same skill. None if absent."""
+    span = find_quote(name, text)
+    core = " ".join(w for w in name.split() if w.lower() not in GENERIC)
+    if span is None and core and core != name:
+        span = find_quote(core, text)
+    if span is None:
+        cid = lex.resolve(name)
+        if not cid.startswith("raw:"):
+            span = next(((s, e) for s, e, _, c in lex.find(text) if c == cid), None)
+    return span
+
+
+def extract_llm_find(doc_id, doc_type, text, sentences=None):
+    """List, then find (E1 recall fix): the LLM only lists skills (ALONE_PROMPT, the same
+    batches, so cached answers are reused), and code looks for each name in the batch's
+    sentences. A name is kept once per sentence it is written in, with that span as its
+    proof; a name written nowhere is dropped. Same rule as llm_prov (no sentence, no skill),
+    but the model is not asked to quote, which made it list a third fewer skills."""
+    lex = lexicon()
+    out, seen = [], set()
+    for batch in batches(sentences or split(text)):
+        names = _ask(ALONE_PROMPT.format(doc_type=_kind(doc_type)), batch,
+                     lambda b: "\n".join(s.text for s in b))
+        for name in names:
+            if isinstance(name, dict):
+                name = name.get("skill") or name.get("name") or ""
+            name = str(name).strip()
+            for s in batch if name else []:
+                span = locate(name, s.text, lex)
+                if span is None:
+                    continue
+                r = row(doc_id, doc_type, "llm_find", name, lex, s, span, check="found", model=config.LLM_MODEL,
+                        negated=bool(NOT_HELD.search(s.text[max(0, span[0] - 80):span[0]])))
+                if (s.sent_id, r["canonical_id"]) not in seen:
+                    seen.add((s.sent_id, r["canonical_id"]))
+                    out.append(r)
+    return out
+
+
 def extract_llm_prov(doc_id, doc_type, text, sentences=None):
     """Returns (kept_rows, rejected_items)."""
     lex = lexicon()
@@ -198,6 +247,14 @@ def extract_llm_prov(doc_id, doc_type, text, sentences=None):
                             proficiency=item.get("proficiency"), requirement=item.get("requirement"),
                             check=verdict, model=config.LLM_MODEL))
     return kept, rejected
+
+
+def extract_final_find(doc_id, doc_type, text, sentences=None):
+    """What the chat reads a new resume or posting with: llm_find without the mentions that say
+    the skill is missing, then the cleanup in clean.py. E1 scores it as final_find."""
+    from .clean import clean
+    return clean([dict(r, extractor="final:llm_find")
+                  for r in extract_llm_find(doc_id, doc_type, text, sentences) if not r["negated"]])
 
 
 def extract_final(doc_id, doc_type, text, rules=None, sentences=None):

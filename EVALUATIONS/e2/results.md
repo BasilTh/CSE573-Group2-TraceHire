@@ -23,7 +23,7 @@ Hybrid uses alpha = 0.5, not tuned yet. The graph arm (LightGCN) is not built ye
 
 How each resume title was mapped is in `onet_labels.csv`. Titles such as "Objective" or "ENGINEERING TECH" map poorly, so treat these numbers as a rough first look.
 
-### Judged relevance (judged by rishi; an unjudged pair counts as not a fit)
+### Judged relevance (labels from an LLM judge; an unjudged pair counts as not a fit)
 
 | Method | P@5 (95% CI) | nDCG@10 (95% CI) | Top-10 pairs judged |
 |---|---|---|---|
@@ -31,5 +31,7 @@ How each resume title was mapped is in `onet_labels.csv`. Titles such as "Object
 | sbert | 0.56 (0.41 to 0.70) | 0.58 (0.45 to 0.71) | 200 of 200 |
 | skills | 0.28 (0.17 to 0.40) | 0.28 (0.17 to 0.40) | 200 of 200 |
 | hybrid | 0.43 (0.30 to 0.56) | 0.45 (0.33 to 0.57) | 200 of 200 |
+
+The fit labels were written by an LLM judge. The judge is a general chat model, not the model TraceHire runs on. It saw what `judge_copy.py` shows: the resume's title, skills and first lines, and the posting's title, company, place and first lines.
 
 586 of this run's 586 pooled pairs are judged.

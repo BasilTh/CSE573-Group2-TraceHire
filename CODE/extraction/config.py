@@ -6,7 +6,7 @@ the ASU API). It has its own endpoint and model settings, so the team's
 OPENAI_BASE_URL (used by the agents) does not redirect it by accident:
   EXTRACTION_BASE_URL  default http://localhost:11434/v1 (Ollama)
   EXTRACTION_MODEL     default llama3.1:8b
-  OPENAI_API_KEY       the same key the agents use; Ollama ignores it
+  OPENAI_API_KEY       the team's key name; Ollama ignores it
 To run extraction on the ASU API instead, set EXTRACTION_BASE_URL to the
 OPENAI_BASE_URL value and EXTRACTION_MODEL to a model the API offers.
 """
@@ -20,11 +20,11 @@ load_dotenv(ROOT / ".env")
 
 DATA = ROOT / "DATA"
 SLICE = DATA / "slice"
-CACHE = DATA / "cache"
 GOLD = DATA / "gold"
 EXTRACTED = DATA / "extracted"
-LIGHTCAST_SKILLS = DATA / "raw" / "lightcast" / "skills.json"
+CACHE = DATA / "cache"
 EVAL = ROOT / "EVALUATIONS"
+LIGHTCAST_SKILLS = DATA / "raw" / "lightcast" / "skills.json"
 
 LLM_BASE_URL = os.getenv("EXTRACTION_BASE_URL", "http://localhost:11434/v1")
 LLM_MODEL = os.getenv("EXTRACTION_MODEL", "llama3.1:8b")

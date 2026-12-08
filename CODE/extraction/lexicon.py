@@ -44,7 +44,18 @@ def _english_words():
 # Vendor-stripped names that are everyday words ("Microsoft Project" -> "Project")
 # would fire on ordinary text, so they are not used as aliases.
 AMBIGUOUS = {"project", "word", "access", "director", "office", "teams", "publisher",
-             "paint", "forms", "flow", "lens", "photos", "mail", "maps", "sheets", "connect"}
+             "paint", "forms", "flow", "lens", "photos", "mail", "maps", "sheets", "connect",
+             # Ordinary phrases, not the product once the brand is gone: "building data pipelines"
+             # is not "Amazon Data Pipeline".
+             "data pipeline", "business intelligence", "content manager", "digital analytics",
+             "network monitor", "application server", "enterprise manager", "virtual server",
+             "dns server", "http server", "building systems", "power systems", "learning management",
+             "manufacturing scheduling", "performance management suites", "recovery manager",
+             "remote data capture", "customs management", "ehs management", "erp financials",
+             "erp operations", "pos data management", "retail solution", "general store",
+             "replication server", "net manager", "unified directory", "advanced procurement",
+             "flow manufacturing", "data integrator", "total quality control management",
+             "federated records management"}
 
 # Acronyms that are general terms, not one product: "AI" must not become
 # "National Instruments NI Vision Builder for Automated Inspection AI".

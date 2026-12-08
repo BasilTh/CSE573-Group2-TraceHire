@@ -18,12 +18,12 @@ from tqdm import tqdm
 
 from extraction import config, llm
 from extraction.extractors import (FIELDS, extract_final, extract_lexicon, extract_llm_alone,
-                                   extract_llm_prov)
+                                   extract_llm_find, extract_llm_prov)
 from extraction.gold import all_docs, gold_docs
 from extraction.sentences import split
 from extraction.service import learned_rules
 
-ARMS = ["lexicon", "llm_alone", "llm_prov", "final"]
+ARMS = ["lexicon", "llm_alone", "llm_prov", "llm_find", "final"]
 REJECT_FIELDS = ["doc_id", "doc_type", "sent_id", "sentence", "skill", "quote", "reason"]
 
 
@@ -70,6 +70,8 @@ def main():
             out["llm_alone"] = extract_llm_alone(*args_, sentences=sents)
         if "llm_prov" in args.arms:
             out["llm_prov"], out["rejected"] = extract_llm_prov(*args_, sentences=sents)
+        if "llm_find" in args.arms:
+            out["llm_find"] = extract_llm_find(*args_, sentences=sents)
         if "final" in args.arms:
             out["final"] = extract_final(*args_, rules=rules, sentences=sents)
         return out

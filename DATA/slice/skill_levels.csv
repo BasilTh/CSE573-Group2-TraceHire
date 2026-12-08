@@ -1,0 +1,440 @@
+skill,resumes,b,se,tier
+project management,89,-2.782,0.159,Easy
+Troubleshooting software,77,-2.54,0.175,Easy
+Microsoft Windows,61,-2.189,0.143,Easy
+Microsoft Excel,59,-2.141,0.171,Easy
+Budgeting software,57,-2.092,0.129,Easy
+Microsoft Office software,56,-2.068,0.191,Easy
+network,53,-1.992,0.14,Easy
+Structured query language SQL,51,-1.94,0.146,Easy
+Microsoft Active Directory,48,-1.859,0.172,Easy
+Database software,47,-1.831,0.209,Easy
+Linux,40,-1.624,0.187,Easy
+Information Technology,39,-1.592,0.181,Easy
+Autodesk AutoCAD,35,-1.458,0.21,Easy
+Oracle software,35,-1.458,0.198,Easy
+hardware,34,-1.423,0.191,Easy
+C,33,-1.387,0.172,Easy
+C++,33,-1.387,0.164,Easy
+Microsoft SharePoint,33,-1.387,0.221,Easy
+Microsoft Outlook,32,-1.35,0.198,Easy
+Local area network LAN software,31,-1.312,0.209,Easy
+technical support,30,-1.273,0.201,Easy
+Data analysis software,29,-1.233,0.185,Easy
+Hypertext markup language HTML,29,-1.233,0.2,Easy
+Access,28,-1.192,0.21,Easy
+Disaster recovery software,28,-1.192,0.229,Easy
+Microsoft Exchange,28,-1.192,0.211,Easy
+Microsoft PowerPoint,28,-1.192,0.249,Easy
+operating systems,28,-1.192,0.22,Easy
+MS Office,27,-1.149,0.222,Easy
+Oracle Java,27,-1.149,0.222,Easy
+process improvement,27,-1.149,0.243,Easy
+Cisco,26,-1.105,0.233,Easy
+budget,25,-1.06,0.225,Easy
+networking,25,-1.06,0.229,Easy
+servers,25,-1.06,0.236,Easy
+Windows 7,24,-1.014,0.227,Easy
+Microsoft Visio,23,-0.965,0.224,Easy
+Microsoft Windows XP,23,-0.965,0.302,Easy
+Word,23,-0.965,0.237,Easy
+documentation,23,-0.965,0.225,Easy
+network security,23,-0.965,0.277,Easy
+ERP software,22,-0.915,0.247,Easy
+SAP software,22,-0.915,0.259,Easy
+TCP/IP,22,-0.915,0.255,Easy
+databases,22,-0.915,0.256,Easy
+installation,22,-0.915,0.209,Easy
+quality assurance,22,-0.915,0.236,Easy
+VoIP,21,-0.863,0.209,Easy
+C#,20,-0.808,0.242,Easy
+network administration,20,-0.808,0.204,Easy
+security,20,-0.808,0.255,Easy
+troubleshoot,20,-0.808,0.243,Easy
+Agile,19,-0.751,0.276,Easy
+UNIX,19,-0.751,0.258,Easy
+VMware,19,-0.751,0.213,Easy
+Virtual private networking VPN software,19,-0.751,0.275,Easy
+procurement,19,-0.751,0.29,Easy
+routers,19,-0.751,0.286,Easy
+CAD,18,-0.692,0.253,Easy
+Cascading style sheets CSS,18,-0.692,0.206,Easy
+Dassault Systemes SolidWorks,18,-0.692,0.265,Easy
+Extensible markup language XML,18,-0.692,0.238,Easy
+JavaScript,18,-0.692,0.267,Easy
+Microsoft SQL Server,18,-0.692,0.204,Easy
+Microsoft Visual Basic,18,-0.692,0.272,Easy
+Python,18,-0.692,0.228,Easy
+Quality,18,-0.692,0.266,Easy
+Scrum,18,-0.692,0.27,Easy
+Wide area network WAN software,18,-0.692,0.3,Easy
+automation,18,-0.692,0.244,Easy
+Lean Manufacturing,17,-0.629,0.304,Easy
+Microsoft Windows Server,17,-0.629,0.322,Easy
+Microsoft Word,17,-0.629,0.246,Easy
+Quality control software,17,-0.629,0.292,Easy
+Root cause analysis software,17,-0.629,0.244,Easy
+Testing software,17,-0.629,0.296,Easy
+The MathWorks MATLAB,17,-0.629,0.246,Easy
+accounting,17,-0.629,0.254,Easy
+backup,17,-0.629,0.231,Easy
+strategic planning,17,-0.629,0.262,Easy
+switches,17,-0.629,0.268,Easy
+Apple iOS,16,-0.563,0.304,Easy
+Domain name system DNS,16,-0.563,0.34,Easy
+Dynamic host configuration protocol DHCP,16,-0.563,0.333,Easy
+Help desk software,16,-0.563,0.247,Easy
+PHP,16,-0.563,0.249,Easy
+Six Sigma,16,-0.563,0.273,Easy
+engineering,16,-0.563,0.271,Easy
+safety,16,-0.563,0.291,Easy
+CRM,15,-0.493,0.284,Easy
+Citrix,15,-0.493,0.277,Easy
+HP,15,-0.493,0.268,Easy
+Preventive maintenance software,15,-0.493,0.3,Easy
+Statistics software,15,-0.493,0.285,Easy
+Training software,15,-0.493,0.262,Easy
+application development,15,-0.493,0.34,Easy
+web development,15,-0.493,0.289,Easy
+Electronics,14,-0.419,0.352,Easy
+ITIL,14,-0.419,0.247,Easy
+Microsoft Visual Studio,14,-0.419,0.261,Easy
+Remedy,14,-0.419,0.314,Easy
+Risk management software,14,-0.419,0.248,Easy
+systems development,14,-0.419,0.245,Easy
+Computer Science,13,-0.34,0.285,Easy
+File transfer protocol FTP software,13,-0.34,0.339,Easy
+Google Android,13,-0.34,0.356,Easy
+HTML5,13,-0.34,0.28,Easy
+IBM,13,-0.34,0.311,Easy
+MySQL,13,-0.34,0.271,Easy
+National Instruments LabVIEW,13,-0.34,0.308,Easy
+Novell,13,-0.34,0.299,Easy
+Statistical process control SPC software,13,-0.34,0.296,Easy
+Windows 2000,13,-0.34,0.306,Easy
+change management,13,-0.34,0.331,Easy
+inspection,13,-0.34,0.256,Easy
+network infrastructure,13,-0.34,0.307,Easy
+repair,13,-0.34,0.362,Easy
+welding,13,-0.34,0.274,Easy
+Business intelligence software,12,-0.256,0.343,Easy
+Drafting software,12,-0.256,0.381,Easy
+Information Security,12,-0.256,0.355,Easy
+Microsoft ASP.NET,12,-0.256,0.284,Easy
+Microsoft Access,12,-0.256,0.311,Easy
+customer service,12,-0.256,0.3,Easy
+manufacturing,12,-0.256,0.27,Easy
+oscilloscopes,12,-0.256,0.305,Easy
+soldering,12,-0.256,0.296,Easy
+upgrade,12,-0.256,0.301,Easy
+validation,12,-0.256,0.296,Easy
+API,11,-0.164,0.306,Easy
+Atlassian JIRA,11,-0.164,0.378,Easy
+Business,11,-0.164,0.429,Easy
+Mac OS,11,-0.164,0.287,Easy
+Power Point,11,-0.164,0.298,Easy
+Reporting software,11,-0.164,0.295,Easy
+Scheduling software,11,-0.164,0.359,Easy
+Storage area network SAN software,11,-0.164,0.296,Easy
+Symantec,11,-0.164,0.303,Easy
+design,11,-0.164,0.392,Easy
+electrical systems,11,-0.164,0.261,Easy
+marketing,11,-0.164,0.292,Easy
+printers,11,-0.164,0.315,Easy
+product development,11,-0.164,0.303,Easy
+research,11,-0.164,0.416,Easy
+ANSYS,10,-0.065,0.358,Medium
+Autodesk Mechanical,10,-0.065,0.318,Medium
+Calibration software,10,-0.065,0.337,Medium
+Cisco Routers,10,-0.065,0.309,Medium
+Database design software,10,-0.065,0.323,Medium
+Firewall software,10,-0.065,0.353,Medium
+Firewalls,10,-0.065,0.329,Medium
+Inventory control software,10,-0.065,0.352,Medium
+Inventory software,10,-0.065,0.452,Easy
+Maintenance software,10,-0.065,0.372,Medium
+Microsoft,10,-0.065,0.343,Medium
+Microsoft Project,10,-0.065,0.302,Medium
+Network management software,10,-0.065,0.408,Medium
+PLC,10,-0.065,0.299,Medium
+QA,10,-0.065,0.325,Easy
+SaaS,10,-0.065,0.355,Easy
+assembly,10,-0.065,0.326,Medium
+computer skills,10,-0.065,0.36,Medium
+computer systems,10,-0.065,0.296,Medium
+continuous improvement,10,-0.065,0.395,Easy
+designing,10,-0.065,0.323,Medium
+financial,10,-0.065,0.34,Medium
+logistics,10,-0.065,0.328,Medium
+schematics,10,-0.065,0.372,Medium
+system administration,10,-0.065,0.387,Easy
+telecommunications,10,-0.065,0.338,Medium
+workstations,10,-0.065,0.371,Medium
+5S,9,0.044,0.365,Medium
+Adobe Photoshop,9,0.044,0.389,Medium
+Antivirus software,9,0.044,0.344,Medium
+CNC,9,0.044,0.316,Medium
+Database management software,9,0.044,0.318,Medium
+Dell,9,0.044,0.352,Medium
+Design of experiments DOE software,9,0.044,0.392,Medium
+Email software,9,0.044,0.352,Medium
+English,9,0.044,0.385,Medium
+GIS,9,0.044,0.429,Medium
+Information Systems,9,0.044,0.312,Medium
+MS Access,9,0.044,0.347,Medium
+MS Excel,9,0.044,0.318,Medium
+MS Project,9,0.044,0.368,Medium
+Mac,9,0.044,0.377,Medium
+Mechanical Engineering,9,0.044,0.294,Medium
+Migration software,9,0.044,0.312,Medium
+Oracle PL/SQL,9,0.044,0.398,Medium
+Project,9,0.044,0.306,Medium
+SDLC,9,0.044,0.329,Medium
+coaching,9,0.044,0.366,Medium
+forecasting,9,0.044,0.428,Medium
+materials,9,0.044,0.327,Medium
+presentations,9,0.044,0.348,Medium
+spreadsheets,9,0.044,0.364,Medium
+wiring,9,0.044,0.328,Medium
+Adobe Acrobat,8,0.164,0.451,Medium
+Amazon Web Services AWS software,8,0.164,0.373,Medium
+Apple,8,0.164,0.498,Medium
+Asset management software,8,0.164,0.319,Medium
+Autodesk Inventor,8,0.164,0.377,Medium
+Business continuity software,8,0.164,0.373,Medium
+Client/Server,8,0.164,0.399,Medium
+Data management software,8,0.164,0.445,Medium
+HTTP,8,0.164,0.352,Medium
+HVAC,8,0.164,0.309,Medium
+Hyper-V,8,0.164,0.321,Medium
+IT,8,0.164,0.375,Medium
+Kaizen,8,0.164,0.367,Medium
+Lean,8,0.164,0.459,Medium
+MPLS,8,0.164,0.43,Medium
+MS Office Suite,8,0.164,0.493,Medium
+Microsoft Office Suite,8,0.164,0.355,Medium
+Minitab,8,0.164,0.474,Medium
+Modeling software,8,0.164,0.283,Medium
+Office,8,0.164,0.474,Medium
+R,8,0.164,0.295,Medium
+SAS,8,0.164,0.373,Medium
+Sales software,8,0.164,0.359,Medium
+Simulation software,8,0.164,0.329,Medium
+Spanish,8,0.164,0.458,Medium
+Statistical analysis software,8,0.164,0.41,Medium
+Supply Chain,8,0.164,0.325,Medium
+VB.NET,8,0.164,0.305,Medium
+Windows 2003,8,0.164,0.392,Medium
+Windows NT,8,0.164,0.543,Medium
+group policy,8,0.164,0.405,Medium
+hardware installation,8,0.164,0.349,Medium
+network systems,8,0.164,0.404,Medium
+processes,8,0.164,0.374,Medium
+.NET,7,0.299,0.389,Medium
+Adobe,7,0.299,0.326,Medium
+Adobe Dreamweaver,7,0.299,0.427,Medium
+Adobe Illustrator,7,0.299,0.405,Medium
+Capacity planning software,7,0.299,0.357,Medium
+Electronic data interchange EDI software,7,0.299,0.427,Medium
+Ethernet,7,0.299,0.348,Medium
+HIPAA,7,0.299,0.357,Medium
+IIS,7,0.299,0.535,Medium
+IT security,7,0.299,0.329,Medium
+Imaging software,7,0.299,0.382,Medium
+JSON,7,0.299,0.353,Medium
+Jenkins,7,0.299,0.404,Medium
+Kanban,7,0.299,0.5,Medium
+MS Word,7,0.299,0.477,Medium
+Network design software,7,0.299,0.451,Medium
+OS,7,0.299,0.44,Medium
+Optimization software,7,0.299,0.349,Medium
+Oracle PeopleSoft,7,0.299,0.438,Medium
+Purchasing software,7,0.299,0.442,Medium
+SCCM,7,0.299,0.395,Medium
+SOA,7,0.299,0.429,Medium
+Supply Chain Management,7,0.299,0.541,Medium
+TCP,7,0.299,0.377,Medium
+Windows Server 2008,7,0.299,0.41,Medium
+Workflow software,7,0.299,0.432,Medium
+best practices,7,0.299,0.311,Medium
+business operations,7,0.299,0.449,Medium
+diagnostics,7,0.299,0.338,Medium
+document management,7,0.299,0.435,Medium
+finance,7,0.299,0.403,Medium
+hand tools,7,0.299,0.37,Medium
+internet,7,0.299,0.416,Medium
+inventory management,7,0.299,0.385,Medium
+jQuery,7,0.299,0.345,Medium
+laptops,7,0.299,0.396,Medium
+mathematics,7,0.299,0.42,Medium
+network configuration,7,0.299,0.349,Medium
+operations,7,0.299,0.434,Medium
+operations management,7,0.299,0.341,Medium
+physics,7,0.299,0.386,Medium
+plumbing,7,0.299,0.309,Medium
+supervision,7,0.299,0.328,Medium
+system design,7,0.299,0.38,Medium
+systems administration,7,0.299,0.4,Medium
+technology,7,0.299,0.371,Medium
+virtual machines,7,0.299,0.337,Medium
+Account management software,6,0.453,0.378,Medium
+Apache,6,0.453,0.394,Hard
+Auditing software,6,0.453,0.61,Medium
+Dassault Systemes CATIA,6,0.453,0.443,Hard
+Data entry software,6,0.453,0.37,Hard
+Data warehouse software,6,0.453,0.328,Hard
+Data warehousing software,6,0.453,0.333,Medium
+ERP systems,6,0.453,0.446,Hard
+Eclipse,6,0.453,0.385,Hard
+FMEA,6,0.453,0.48,Hard
+GD&T,6,0.453,0.437,Medium
+GUI,6,0.453,0.455,Medium
+Ghost,6,0.453,0.421,Medium
+Google Cloud software,6,0.453,0.452,Medium
+IBM Cognos,6,0.453,0.481,Medium
+IT support,6,0.453,0.428,Medium
+Intel,6,0.453,0.431,Hard
+Lean Six Sigma,6,0.453,0.473,Medium
+Microsoft Azure software,6,0.453,0.399,Medium
+Multimeters,6,0.453,0.34,Hard
+Network addressable storage NAS software,6,0.453,0.422,Hard
+Office 365,6,0.453,0.467,Medium
+PC,6,0.453,0.531,Medium
+Patch management software,6,0.453,0.419,Hard
+Payroll software,6,0.453,0.414,Hard
+Perl,6,0.453,0.483,Medium
+Process control software,6,0.453,0.424,Medium
+SAP Business Objects,6,0.453,0.463,Hard
+SOPs,6,0.453,0.514,Hard
+Systems integration software,6,0.453,0.478,Hard
+Tableau,6,0.453,0.447,Medium
+Video editing software,6,0.453,0.489,Medium
+Web Services,6,0.453,0.552,Medium
+Windows Server 2012,6,0.453,0.383,Hard
+analysis,6,0.453,0.367,Medium
+blueprints,6,0.453,0.544,Medium
+broadcast,6,0.453,0.413,Medium
+computer hardware,6,0.453,0.456,Hard
+contract negotiation,6,0.453,0.369,Medium
+cost analysis,6,0.453,0.415,Medium
+data centers,6,0.453,0.368,Medium
+data migration,6,0.453,0.454,Hard
+data security,6,0.453,0.439,Hard
+database administration,6,0.453,0.451,Medium
+desktop support,6,0.453,0.552,Hard
+fabrication,6,0.453,0.487,Hard
+help desk support,6,0.453,0.375,Medium
+implementation,6,0.453,0.42,Hard
+infrastructure,6,0.453,0.393,Hard
+intranet,6,0.453,0.372,Medium
+machining,6,0.453,0.541,Medium
+management,6,0.453,0.392,Medium
+manufacturing processes,6,0.453,0.512,Medium
+mechanical design,6,0.453,0.409,Medium
+negotiation,6,0.453,0.455,Hard
+network monitoring,6,0.453,0.503,Medium
+packaging,6,0.453,0.632,Hard
+planning,6,0.453,0.373,Hard
+protocols,6,0.453,0.467,Hard
+software testing,6,0.453,0.482,Hard
+test plans,6,0.453,0.367,Hard
+vendor management,6,0.453,0.342,Hard
+ATL,5,0.632,0.491,Hard
+Avaya,5,0.632,0.616,Hard
+BI,5,0.632,0.401,Hard
+BOM,5,0.632,0.523,Hard
+Bash,5,0.632,0.544,Hard
+Business analysis software,5,0.632,0.528,Hard
+CSS3,5,0.632,0.559,Hard
+Cisco Switches,5,0.632,0.413,Hard
+Computerized maintenance management system CMMS,5,0.632,0.517,Hard
+DMAIC,5,0.632,0.472,Hard
+Disk operating system DOS,5,0.632,0.527,Hard
+ETL,5,0.632,0.496,Hard
+Encryption software,5,0.632,0.518,Hard
+Estimating software,5,0.632,0.459,Hard
+Exchange Server,5,0.632,0.45,Hard
+Failure analysis software,5,0.632,0.483,Hard
+Flash,5,0.632,0.603,Hard
+Global positioning system GPS software,5,0.632,0.566,Hard
+Google Video,5,0.632,0.561,Hard
+Great Plains,5,0.632,0.454,Hard
+IBM Lotus Notes,5,0.632,0.424,Hard
+IP,5,0.632,0.587,Hard
+IPC,5,0.632,0.491,Hard
+ISO 9001,5,0.632,0.505,Hard
+IT infrastructure,5,0.632,0.452,Hard
+Industrial Engineering,5,0.632,0.379,Hard
+Information Assurance,5,0.632,0.468,Hard
+LAN/WAN,5,0.632,0.417,Hard
+MFC,5,0.632,0.491,Hard
+MPEG-DASH,5,0.632,0.491,Hard
+MS SQL,5,0.632,0.505,Hard
+Management information systems MIS,5,0.632,0.47,Hard
+MathCAD,5,0.632,0.443,Hard
+McAfee,5,0.632,0.569,Hard
+Meetings,5,0.632,0.501,Hard
+Mercurial,5,0.632,0.491,Hard
+MicroStation,5,0.632,0.538,Hard
+Microsoft PowerShell,5,0.632,0.471,Hard
+Microsoft SQL,5,0.632,0.542,Hard
+Nexio,5,0.632,0.491,Hard
+Novell Netware,5,0.632,0.623,Hard
+OOP,5,0.632,0.491,Hard
+Oracle Database,5,0.632,0.536,Hard
+PBX,5,0.632,0.539,Hard
+PCs,5,0.632,0.698,Hard
+Programmable Logic Controllers,5,0.632,0.452,Hard
+REST API,5,0.632,0.491,Hard
+Risk analysis software,5,0.632,0.513,Hard
+Risk assessment software,5,0.632,0.415,Hard
+SCADA,5,0.632,0.394,Hard
+STL,5,0.632,0.491,Hard
+Ubuntu,5,0.632,0.482,Hard
+Visual C++,5,0.632,0.491,Hard
+Web design software,5,0.632,0.444,Hard
+Windows Server 2003,5,0.632,0.404,Hard
+algorithms,5,0.632,0.619,Hard
+backup and recovery,5,0.632,0.552,Hard
+banking,5,0.632,0.396,Hard
+business applications,5,0.632,0.489,Hard
+carpentry,5,0.632,0.39,Hard
+codec SDK,5,0.632,0.491,Hard
+compliance,5,0.632,0.321,Hard
+configuration,5,0.632,0.567,Hard
+configuration management,5,0.632,0.522,Hard
+content management,5,0.632,0.599,Hard
+data collection,5,0.632,0.462,Hard
+equipment maintenance,5,0.632,0.435,Hard
+fiber optics,5,0.632,0.473,Hard
+gap analysis,5,0.632,0.419,Hard
+hardware repair,5,0.632,0.517,Hard
+hardware support,5,0.632,0.523,Hard
+hardware troubleshooting,5,0.632,0.627,Hard
+insurance,5,0.632,0.388,Hard
+machine learning,5,0.632,0.474,Hard
+machinery,5,0.632,0.398,Hard
+mechanical repair,5,0.632,0.474,Hard
+monitoring,5,0.632,0.485,Hard
+network connectivity,5,0.632,0.556,Hard
+network engineering,5,0.632,0.444,Hard
+network operations,5,0.632,0.561,Hard
+performance testing,5,0.632,0.442,Hard
+performance tuning,5,0.632,0.458,Hard
+personnel,5,0.632,0.497,Hard
+policies,5,0.632,0.578,Hard
+process engineering,5,0.632,0.583,Hard
+progress,5,0.632,0.518,Hard
+rapid json,5,0.632,0.491,Hard
+robotics,5,0.632,0.517,Hard
+scanners,5,0.632,0.509,Hard
+scripts,5,0.632,0.427,Hard
+server administration,5,0.632,0.502,Hard
+server management,5,0.632,0.594,Hard
+spectrum analyzers,5,0.632,0.479,Hard
+support,5,0.632,0.516,Hard
+systems analysis,5,0.632,0.599,Hard
+systems engineering,5,0.632,0.452,Hard
+threads,5,0.632,0.491,Hard
+virtualization,5,0.632,0.507,Hard
+wireless network,5,0.632,0.511,Hard

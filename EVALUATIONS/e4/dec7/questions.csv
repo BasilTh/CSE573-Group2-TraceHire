@@ -1,0 +1,177 @@
+question_id,resume_id,kind,question,gold_sql
+83816738-match,83816738,match,Which jobs fit me best?,
+83816738-advice,83816738,advice,What skills should I learn next?,
+83816738-resume,83816738,resume,How can I make my resume stronger?,
+83816738-company,83816738,company,What can you tell me about Leidos as an employer?,
+83816738-outreach,83816738,outreach,Write a short message to a recruiter at Leidos about the Jr Java Developer (Entry Level) role.,
+83816738-fit,83816738,fit,"Am I a good fit for this job?
+
+Jr Java Developer (Entry Level) at Leidos
+
+Description
+
+Entry-level Java Developers currently in the Baltimore MD area – Unleash Your Potential
+
+At Leidos, we deliver innovative solutions through the efforts of our diverse and talented people who are dedicated to our customers’ success. We empower our teams, contribute to our communities, and operate sustainable. Everything we do is built on a commitment to do the right thing for our customers, our people, and our community. Our Mission, Vision, and Values guide the way we do business.
+
+Your greatest work is ahead!
+
+The Health Mission Solutions division at Leidos is looking for an entry-level Java Developer with less than 2 years of experience to support the Office of Child Support Services (OCSS) program based out of Baltimore, MD. The Jr Java Developer will gather and understand business requirements, translate those requirements into technical and functional requirements, create efficient designs, development, and unit testing of Java technology-based applications in an Agile development environment. The Java-based application architectures include web applications, webservices, batch applications, and database operations. Candidate must demonstrate the ability to work independently or under only general direction and be familiar with Agile Software Development methodologies. The applicant should be able to receive constructive criticism of code by others when participating in peer reviews.
+
+Location: Primarily remote with the ability to attend key meetings in the Baltimore, MD office.
+
+ Local candidates preferred or within a 2-hour radius. Relocation assistance is not available.
+
+Sponsorship is not available.
+
+ Candidate must live in the U.S. currently and for the past three (3) consecutive years to be considered. Must be able to obtain and maintain Public Trust suitability.
+
+Why Leidos?
+
+Leidos is committed to help employees achieve their personal and professional goals with a strong focus on career, flexibility, and well-being. Learn more about Leidos Life at https://www.leidos.com/employees/life.
+
+Your Role And Primary Responsibilities
+
+Ensure the best possible performance, quality, and responsiveness of the applications.Identify bottlenecks and bugs, and devise solutions to these problems.Help maintain code quality, organization, and automation.Having knowledge to critique code of others by participating in peer reviews.
+
+Basic Qualifications / Skills
+
+Bachelor’s degree from an accredited college or university in a related discipline, or equivalent experience/combined education, with less than 2 years of relevant professional experience.Development skills on Java EE Technologies, JavaScript, Subversion, SonarQube, Jenkins and Nexus.Experience in the following areas: Eclipse, MAVEN, Apache HTTP and Tomcat, HTML5, CSS3, Bootstrap, jQuery, Underscore.js, JSP, JSTL, JAVA Servlets, JDBC, SQL, Spring Framework 4.x (including Spring MVC and Spring JDBC), Spring Boot Micro services and API Design, XML, JAVA 8, and JAVA IO processing.Experience with installation of COTs products and development of Service Oriented Architecture (SOA) and web services.Apache Axis 1.x, Apache CXF, JAX-WS, WS-Security, JAXB, iText, POI Framework, Spring batch, Web application integration with REST Services, and Web application design.Familiar with single sign-on technologies.Spring Cloud components for Microservices.Experience with AWS, Jira and Adobe Acrobat.Able to multi-task and work in a dynamic, fast-paced environment.Good verbal and written communication skills.Candidates must have lived in the USA for the past 3 consecutive years.Must be able to obtain and maintain Public Trust clearance.
+
+Preferred
+
+Experience working in a children and families support services environment is a plus.
+
+Original Posting Date
+
+2024-03-14
+
+While subject to change based on business needs, Leidos reasonably anticipates that this job requisition will remain open for at least 3 days with an anticipated close date of no earlier than 3 days after the original posting date as listed above.
+
+Pay Range
+
+Pay Range $53,950.00 - $97,525.00
+
+The Leidos pay range for this job level is a general guideline only and not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law.",
+26746496-match,26746496,match,Which jobs fit me best?,
+26746496-advice,26746496,advice,What skills should I learn next?,
+26746496-resume,26746496,resume,How can I make my resume stronger?,
+26746496-company,26746496,company,What can you tell me about CNA Search as an employer?,
+26746496-outreach,26746496,outreach,Write a short message to a recruiter at CNA Search about the Web Application Developer role.,
+26746496-fit,26746496,fit,"Am I a good fit for this job?
+
+Web Application Developer at CNA Search
+
+CNA Search is seeking a REMOTE Senior Web Application Developer for a Direct hire position (Must live in United States and Proof of Residency). Only GC or USC not able to sponsor nor H4, L2 etc.... Only GC or USC please read East Coast Coding time again Must Code on East Coast 
+The Senior Web Application Developer will be responsible for development, web services development, database design and deployment. Performing system updates, regular security and vulnerability scans, manage large datasets, handle high server loads and administer a large number of users.
+Responsibilities:• Design new scalable solutions• Develop responsive UI views, interfacing with backend technologies.• Application design, architecture, and security.• Develop using current standard web techniques in C#, Asp.net/SQL Server,Asp.net Core, CSS3, HTML5, JavaScript, etc.• Develop using various document types including XML, JSON, SVG, etc.• Refactor existing features to improve performance and/or scalability• Writing/optimizing SQL queries for efficiency to improve database performance• Interface with third-party partners by building solutions (i.e., APIs).
+Requirements:
+• Bachelor’s degree in Computer Science, Engineering, or related industry experience• 4+ years of experience in developing high availability web applications; back end and front end•Familiar with each step of a software development lifecycle.• Excellent experience with web application design patterns.• Strong experience in C#, .net Environment, JavaScript, CSS, HTML, or equivalent.• Strong experience in MS SQL Server database queries and database architecture• Proficiency in data and performance analysis• Knowledge and experience web accessibility standards and web security best practices• Knowledge and experience in responsive web design• Knowledge and experience in Domain Driven design• Experience with cloud server architecture• Experience in GIT and source code management",
+19796840-match,19796840,match,Which jobs fit me best?,
+19796840-advice,19796840,advice,What skills should I learn next?,
+19796840-resume,19796840,resume,How can I make my resume stronger?,
+19796840-company,19796840,company,What can you tell me about Floor & Decor as an employer?,
+19796840-outreach,19796840,outreach,Write a short message to a recruiter at Floor & Decor about the Information Technology Manager ServiceNow role.,
+19796840-fit,19796840,fit,"Am I a good fit for this job?
+
+Information Technology Manager ServiceNow at Floor & Decor
+
+Purpose
+
+The ServiceNow Manager at Floor & Decor is tasked with collaborating closely with internal teams, engaging stakeholders, and establishing service level agreements (SLAs) for both internal and Managed Service Provider (MSP) teams. This role involves intricately defining the scope of IT services to be provided and setting key performance indicators (KPIs) and metrics to assess the performance of the ServiceNow platform and MSP partners, detailing their measurement methodologies.
+
+Moreover, the ServiceNow Manager is responsible for crafting and refining the processes for IT Service Desk Corporate, Store Support, and MSP operations within the ServiceNow platform. This includes comprehensive documentation, auditing procedures, and ensuring alignment with the strategic direction and objectives set forth by Service Desk leadership. Continual analysis of workflows and performance metrics is central to this role, driving the implementation of strategies aimed at enhancing efficiency and streamlining operations within the ServiceNow environment.
+
+Minimum Eligibility Requirements
+
+Certifications: ServiceNow Certified System Administrator (CSA)Platform Management: 5+ years of experience overseeing the administration, configuration, and customization of the ServiceNow platform to meet the organization's needs. This includes managing user access, security, workflows, forms, and integrations with other systems. Experience working in all the flowing ServiceNow applications suites is preferred ITSM, CSM, SPM, and ITOM.Service Delivery: 5+ years of experience ensuring the effective delivery of IT services through ServiceNow, including incident management, problem management, change management, service catalog management, and request fulfillment. This involves defining and optimizing service processes and workflows within ServiceNow.Stakeholder Engagement: Collaborating with stakeholders across the organization to understand their requirements and priorities, and to ensure that ServiceNow solutions align with business goals. This may involve gathering feedback, conducting workshops, and facilitating discussions to drive adoption and satisfaction.Governance and Compliance: Establishing governance frameworks and best practices for the use of ServiceNow, ensuring compliance with organizational policies, industry regulations, and security standards. This includes conducting regular audits, implementing controls, and managing risks associated with ServiceNow usage.Performance Monitoring and Optimization: Monitoring the performance and utilization of the ServiceNow platform, analyzing data and metrics to identify areas for improvement and optimization. This may involve conducting performance tuning, capacity planning, and implementing enhancements to enhance the platform's effectiveness and efficiency.Team Leadership and Development: Leading a team of ServiceNow administrators, developers, and analysts, providing guidance, support, and mentorship to ensure their success. This includes defining roles and responsibilities, setting goals and objectives, and fostering a culture of continuous learning and professional development.Vendor Management: Managing relationships with ServiceNow vendors, partners, and consultants, including contract negotiation, vendor selection, and oversight of external resources. This may involve collaborating with procurement and legal teams to ensure compliance with contractual agreements and service level agreements.Project Management: Leading ServiceNow implementation projects, upgrades, and enhancements from initiation to completion. This includes defining project scope, timelines, and deliverables, managing resources and budgets, and communicating progress and status updates to stakeholders.User Training and Support: Providing training and support to users of the ServiceNow platform, ensuring they have the knowledge and skills required to effectively utilize its features and functionality. This may involve developing training materials, conducting workshops, and providing ongoing assistance and guidance as needed.Continuous Improvement: Driving continuous improvement initiatives to enhance the capabilities, usability, and value of the ServiceNow platform. This includes soliciting feedback from users, staying current with platform updates and best practices, and actively participating in user communities and forums.
+
+Essential Job Functions
+
+Manage and lead a team of ServiceNow developers and configurators, including hiring, training, coaching, and performance management.Develop and implement ServiceNow policies, procedures, and best practices to ensure consistent and high-quality support services.Monitor ServiceNow performance metrics and KPIs to identify areas for improvement and drive continuous service improvement initiatives.Coordinate with other IT teams and stakeholders to resolve escalated issues and ensure timely resolution of service requests and incidents.Oversee the deployment and maintenance of the ServiceNow system to support efficient service delivery.Provide technical expertise and guidance to ServiceNow staff, assisting with complex technical issues and escalations.Foster a customer-focused culture within the ServiceNow team, promoting excellent communication and collaboration with end-users.Stay up to date on industry trends and best practices in IT service management, recommending and implementing innovations to enhance service delivery.Develop and maintain documentation, knowledge articles, and training materials to support ServiceNow operations and knowledge transfer.Work with IT teams to generate and deliver regular ServiceNow reports and presentations for senior management, summarizing service desk performance, trends, and key metrics.Establish best practices throughout the entire technical support process.Oversee IT Service Desk transformation initiatives to ensure they support the achievement of the short/long term plan(s)Perform other such roles, activities and duties as may be required by executive management or by any other managerial representative of F&D from time to time.
+
+Working Conditions (travel & Environment)
+
+Limited travel required including air and carWhile performing the duties of this job, the employee may occasionally be exposed to a warehouse environment and moving vehicles. The noise level in the work environment is typically quiet to moderate.
+
+Physical/Sensory Requirements
+
+Sedentary Work – Ability to exert 10 - 20 pounds of force occasionally, and/or negligible amount of force frequently to lift, carry, push, pull or otherwise move objects. Sedentary work involves sitting most of the time, but may involve walking or standing for brief periods of time.
+
+Note: Floor & Decor considers all applicants for employment without regard to race, color, religion, sex, gender identity, sexual orientation, national origin, age, disability, medical condition, pregnancy, marital or familial status, veteran status, or based on any other class protected by applicable federal, state, or local law. Floor & Decor also provides reasonable accommodations to qualified individuals with disabilities in accordance with the Americans with Disabilities Act and applicable state and local law.
+
+This job description does not constitute an employment agreement between the employer and the employee and is subject to change by the employer at its sole discretion.
+
+Benefits & Rewards
+
+Bonus opportunities at every levelCareer advancement opportunitiesRelocation opportunities across the country401k with discretionary company matchEmployee Stock Purchase PlanReferral Bonus ProgramMedical, Dental, Vision, Life and other Insurance Plans (subject to eligibility criteria)
+
+Equal Employment Opportunity
+
+Floor & Decor provides equal employment opportunities to all associates and applicants without regard to age, race, color, religion or creed, national origin or ancestry, sex (including pregnancy), sexual orientation, gender, gender identity, disability, veteran status, genetic information, ethnicity, citizenship, or any other category protected by law.
+
+This policy applies to all areas of employment, including recruitment, testing, screening, hiring, selection for training, upgrading, transfer, demotion, layoff, discipline, termination, compensation, benefits and all other privileges, terms and conditions of employment. This policy and the law prohibit employment discrimination against any associate or applicant on the basis of any legally protected status outlined above.
+
+R036619",
+22890839-match,22890839,match,Which jobs fit me best?,
+22890839-advice,22890839,advice,What skills should I learn next?,
+22890839-resume,22890839,resume,How can I make my resume stronger?,
+22890839-company,22890839,company,What can you tell me about National Safety Apparel as an employer?,
+22890839-outreach,22890839,outreach,Write a short message to a recruiter at National Safety Apparel about the IT Support & SFC Specialist role.,
+22890839-fit,22890839,fit,"Am I a good fit for this job?
+
+IT Support & SFC Specialist at National Safety Apparel
+
+Reports To: Director of IT
+Direct Reports: None
+FLSA Status: Non-Exempt
+Employment Type: Full time
+Company Overview: National Safety Apparel, Inc. is a leading provider of high-quality safety apparel and equipment. With a strong commitment to protecting workers in various industries, we strive to deliver innovative solutions and exceptional customer service. We are currently seeking a dedicated and knowledgeable IT Support Technician to join our team. This position will be primarily based at our production facility in Cleveland, OH.
+Position Overview: As an IT Support Technician at National Safety Apparel, Inc., you will play a crucial role in providing technical support to our employees and maintaining the IT infrastructure at our production facilities. Your responsibilities will include troubleshooting hardware and software issues, assisting with network setup and maintenance, and ensuring the smooth operation of our systems. This position requires excellent communication skills, attention to detail, and the ability to adapt to evolving IT needs.
+Essential Job Functions: Provide tier 1 helpdesk for all Cleveland based employees.Install, configure, and upgrade computer systems and software, ensuring optimal performance and security.Collaborate with the IT team to implement and maintain network infrastructure, including routers, switches, and wireless access points.Assist in the setup and configuration of production-related equipment and software.Manage user accounts, permissions, and access rights, ensuring adherence to security policies and procedures.Conduct regular system audits and implement security measures to protect sensitive data.Coordinate with external vendors for hardware and software procurement, maintenance, and repairs.Document IT processes, procedures, and troubleshooting guides for internal reference.Stay updated on emerging technologies and trends in IT support, recommending improvements and implementing best practices.]
+Shop Floor Control focused functions:Configure and install SFC tablets and displays throughout the production floor. Enroll and maintain Android tablets and policies in Meraki mobile device management system.Troubleshoot issues relating to the SFC device profiles, settings, and configurations. Research, test, and implement solutions.Build an intricate knowledge of the integrations between the SFC system, payroll and ERP systems. Collaborate with stakeholders of the SFC system at other facilities.
+Training: Provided on the job
+Qualifications: Associate or Bachelor's Degree in Computer Science, Information Technology, or a related field is preferred.Proven experience in an IT support role, preferably in a manufacturing or production environment.Strong knowledge of Windows operating systems and Microsoft Office suite.Familiarity with network infrastructure, including TCP/IP, DHCP, DNS, and basic troubleshooting.Experience with Active Directory, group policies, and user account management.Basic knowledge of hardware troubleshooting and repairs.Excellent problem-solving and communication skills.Ability to prioritize and manage multiple tasks in a fast-paced environment.Flexibility to travel as required.
+Key Competencies: Interpersonal skills, organizational skills, ability to multi-task, excellent verbal and written communication skills, achievement-oriented, teamwork, analytical thinking, problem solving, initiative.
+Physical Requirements: Must be able to sit or stand for duration of work day and complete heavy computer work. Must be able to occasionally lift objects weighing up to 50 lbs.
+Working Conditions: Temperature-controlled office and production environments. Occasional travel may be required.
+EEO Statement: National Safety Apparel provides equal employment opportunities for all persons regardless of race, color, religion, sex, national origin, handicap, disability, ancestry, age, veteran status, marital status, sexual orientation or any other protected group status as defined by law.",
+82246962-match,82246962,match,Which jobs fit me best?,
+82246962-advice,82246962,advice,What skills should I learn next?,
+82246962-resume,82246962,resume,How can I make my resume stronger?,
+82246962-company,82246962,company,What can you tell me about Google as an employer?,
+82246962-outreach,82246962,outreach,"Write a short message to a recruiter at Google about the Data Center Technician, Global Server Operations role.",
+82246962-fit,82246962,fit,"Am I a good fit for this job?
+
+Data Center Technician, Global Server Operations at Google
+
+Minimum qualifications:
+
+Experience in maintenance, monitoring of server systems, operating systems, or networking protocols.Experience in Hardware, Networking Equipment, Operating Systems, and Data Center Operations.Ability to travel and work non-standard hours (including weekends, holidays, alternate work hours, and change shifts).
+
+Preferred qualifications:
+
+Experience working with and troubleshooting hardware/network related issues using Linux based tools. Ability to balance competing priorities and manage several time-sensitive projects with minimal direction in a fast-paced environment.Coding skills in Python or familiarity with scripting languages (Shell).
+
+About the jobGoogle isn't just a software company. The Hardware Operations team is responsible for monitoring the state-of-the-art physical infrastructure behind Google's powerful search technology. As an Operations Technician, you'll install, configure, test, troubleshoot and maintain hardware (like servers and its components) and server software (like Google's Linux cluster). You'll also take on the configuration of more complex components such as networks, routers, hubs, bridges, switches and networking protocols. You'll participate in or lead small project teams on larger installations and develop project contingency plans. A typical day involves manual movement and installation of racks, and while it can sometimes be physically demanding, you are excited to work with infrastructure that is at the cutting-edge of computer technology.Behind everything our users see online is the architecture built by the Technical Infrastructure team to keep it running. From developing and maintaining our data centers to building the next generation of Google platforms, we make Google's product portfolio possible. We're proud to be our engineers' engineers and love voiding warranties by taking things apart so we can rebuild them. We keep our networks up and running, ensuring our users have the best and fastest experience possible.
+
+The US base salary range for this full-time position is $66,500-$100,000 + bonus + equity + benefits. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.
+
+Please note that the compensation details listed in US role postings reflect the base salary only, and do not include bonus, equity, or benefits. Learn more about benefits at Google .
+
+Responsibilities
+
+Contribute to and lead efforts/projects in the deployment, maintenance, and support of current and new data center servers and network infrastructure.Lead complex troubleshooting and resolve critical or escalated technical issues over a significant population of affected equipment.Assist in deploying next generation ML platforms, providing feedback to local deployment/project teams.Help test and troubleshoot new complex server hardware components and designs.Configure and troubleshoot fiber and network devices/optics. 
+
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form .",
+data-01,83816738,data,How many postings ask for Python?,SELECT COUNT(DISTINCT job_id) FROM job_skills WHERE lower(skill) LIKE '%python%'
+data-02,83816738,data,How many postings ask for both SQL and Python?,SELECT COUNT(DISTINCT a.job_id) FROM job_skills a JOIN job_skills b ON a.job_id = b.job_id WHERE lower(a.skill) LIKE '%sql%' AND lower(b.skill) LIKE '%python%'
+data-03,83816738,data,What is the median listed yearly salary of postings that ask for AWS?,SELECT median(salary) FROM postings WHERE job_id IN (SELECT job_id FROM job_skills WHERE lower(skill) LIKE '%aws%')
+data-04,83816738,data,How many entry level postings are in Texas?,SELECT COUNT(*) FROM postings WHERE experience_level = 'Entry level' AND state = 'TX'
+data-05,83816738,data,Which state has the most postings?,SELECT state FROM postings WHERE state IS NOT NULL GROUP BY state ORDER BY COUNT(*) DESC LIMIT 1
+data-06,83816738,data,Which company has the most postings?,SELECT company_name FROM postings WHERE company_name != '' GROUP BY company_name ORDER BY COUNT(*) DESC LIMIT 1
+data-07,83816738,data,What share of postings list a salary?,SELECT AVG(salary IS NOT NULL) FROM postings
+data-08,83816738,data,Which five skills do postings ask for most?,SELECT skill FROM job_skills GROUP BY skill ORDER BY COUNT(DISTINCT job_id) DESC LIMIT 5
+data-09,83816738,data,What is the average listed yearly salary of Mid-Senior level postings?,SELECT AVG(salary) FROM postings WHERE experience_level = 'Mid-Senior level'
+data-10,83816738,data,"How many postings in California list a yearly salary above 150,000 dollars?",SELECT COUNT(*) FROM postings WHERE state = 'CA' AND salary > 150000

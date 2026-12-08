@@ -1,4 +1,4 @@
-"""Last cleanup of the final rows, following our labeling guide.
+"""Last cleanup of the final rows, following DATA/gold/LABELING_GUIDE.md.
 
 The LLM sometimes returns things the guide says are not skills. This step:
 1. folds odd skill_class values into tool / technique / domain / cert,
@@ -7,8 +7,8 @@ The LLM sometimes returns things the guide says are not skills. This step:
    name as a tool or as an employer / client ("support for Google" vs "Google Apps"), and drops
    the employer / client ones.
 
-Our extraction experiment scores the output before this step and after it, so the effect of
-the cleanup is measured.
+E1 scores llm_prov before this step and final after
+it, so the effect of the cleanup is measured.
 """
 import csv
 import re

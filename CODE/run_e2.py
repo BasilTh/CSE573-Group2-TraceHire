@@ -5,10 +5,21 @@ and scores the top 10 with P@5 and nDCG@10, with 95% bootstrap intervals.
     sbert   Sentence-BERT all-MiniLM-L6-v2, texts cut into chunks and averaged
     skills  overlap of extracted skill sets (pipeline.match_jobs)
     hybrid  0.5 * sbert + 0.5 * skills, both min-max scaled per resume
+    lightgcn  LightGCN (CODE/lightgcn.py) trained on all postings and every resume except the
+            20 E2 resumes; an E2 resume is the mean of its skills' vectors, and a posting's score
+            is the cosine with the posting's vector
+    hybrid_gcn  0.5 * sbert + 0.5 * lightgcn, both min-max scaled per resume
+
+The mix alpha is also tuned, leaving one resume out: for each resume, the alpha in 0, 0.1 ... 1
+with the best mean nDCG@10 on the other 19 resumes is used on it. Tuning only ranks pairs that
+somebody judged (a "condensed list"), so it never needs new judgments.
 
 Relevance comes from two sources:
-    judged  the sheet EVALUATIONS/e2/judging_sheet.csv, filled in by two judges
-            (1 = a reasonable fit, 0 = not). When they disagree, the O*NET rule decides.
+    judged  the sheet EVALUATIONS/e2/judging_sheet.csv (1 = a reasonable fit, 0 = not).
+            The judge_llm column was filled in by an LLM judge,
+            and it is what the tables score. A person can mark a sample in judge_human
+            (python CODE/judge_copy.py human 50); that column only measures how often
+            the person and the LLM judge agree.
     onet    automatic: the resume title and the job title map to the same O*NET
             group. Strict = same broad occupation (first six characters of the code,
             such as 15-125); lenient = same minor group (first five, such as 15-12).
@@ -30,14 +41,18 @@ import sys
 import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics import cohen_kappa_score
 from sklearn.metrics.pairwise import cosine_similarity
 
 import pipeline
 
 OUT = pipeline.SLICE.parent.parent / "EVALUATIONS" / "e2"
 ONET_TITLES = pipeline.SLICE.parent / "raw" / "onet" / "job_titles.csv"
-JUDGES = ["judge_rishi", "judge_basil"]
-METHODS = ["tfidf", "sbert", "skills", "hybrid"]
+LLM, HUMAN = "judge_llm", "judge_human"
+JUDGE_NOTE = ("The fit labels were written by an LLM judge. The judge is a general chat model, not the model TraceHire runs on. "
+              "It saw what `judge_copy.py` shows: the resume's title, skills and first lines, and the posting's "
+              "title, company, place and first lines.")
+METHODS = ["tfidf", "sbert", "skills", "hybrid", "lightgcn", "hybrid_gcn"]
 ALPHA, K, SEED = 0.5, 10, 573
 
 
@@ -70,7 +85,7 @@ def skills_by_doc(file):
 
 
 def rank_all(resumes, jobs, have):
-    """Returns {method: {resume_id: [job_id, ...] ranked best first}}."""
+    """Returns {method: {resume_id: [job_id, ...] ranked best first}} and the score matrices."""
     from sentence_transformers import SentenceTransformer
 
     texts = [r["text"] for r in resumes]
@@ -88,12 +103,47 @@ def rank_all(resumes, jobs, have):
     scores["skills"] = overlap
     scores["hybrid"] = np.array([ALPHA * minmax(s) + (1 - ALPHA) * minmax(o) for s, o in zip(scores["sbert"], overlap)])
 
+    import lightgcn
+    held_out = {r["resume_id"] for r in resumes}
+    docs = {}
+    for row in pipeline.skill_rows(pipeline.SKILLS_FILE):
+        if not (row["doc_type"] == "resume" and row["doc_id"] in held_out):
+            docs.setdefault((row["doc_type"], row["doc_id"]), set()).add(row["skill"])
+    dvec, svec, di, si = lightgcn.train(docs)
+    jvec = np.array([dvec[di[("job", j["job_id"])]] if ("job", j["job_id"]) in di else np.zeros(svec.shape[1]) for j in jobs])
+    jvec /= np.maximum(np.linalg.norm(jvec, axis=1, keepdims=True), 1e-9)
+    rvec = np.array([lightgcn.fold_in(have.get(r["resume_id"], set()), svec, si) for r in resumes])
+    rvec /= np.maximum(np.linalg.norm(rvec, axis=1, keepdims=True), 1e-9)
+    scores["lightgcn"] = rvec @ jvec.T
+    scores["hybrid_gcn"] = np.array([ALPHA * minmax(s) + (1 - ALPHA) * minmax(g) for s, g in zip(scores["sbert"], scores["lightgcn"])])
+
     ids = [j["job_id"] for j in jobs]
     ranked = {}
     for m, s in scores.items():
         # skill overlap gives many ties at zero; ties break by posting order, which is random
         ranked[m] = {r["resume_id"]: [ids[i] for i in np.argsort(-s[a], kind="stable")[:K]] for a, r in enumerate(resumes)}
-    return ranked
+    return ranked, scores
+
+
+def tuned(scores, other, labels, resumes, ids):
+    """Leave one resume out tuning of alpha * sbert + (1 - alpha) * other, on condensed lists
+    (only judged postings are ranked). Returns table lines for alpha = 0.5 and for the tuned alpha."""
+    grid, col = np.round(np.linspace(0, 1, 11), 1), {j: i for i, j in enumerate(ids)}
+    rids = [r["resume_id"] for r in resumes if labels.get(r["resume_id"])]
+
+    def score(rid, alpha):
+        a, rel = next(i for i, r in enumerate(resumes) if r["resume_id"] == rid), labels[rid]
+        mix = alpha * minmax(scores["sbert"][a]) + (1 - alpha) * minmax(scores[other][a])
+        return metrics(sorted(rel, key=lambda j: -mix[col[j]])[:K], rel)
+    at = {(rid, al): score(rid, al) for rid in rids for al in grid}
+    picked = {rid: max(grid, key=lambda al: np.mean([at[o, al][1] for o in rids if o != rid])) for rid in rids}
+    lines = []
+    for name, alpha in ((f"alpha 0.5", lambda rid: 0.5), ("alpha tuned", picked.get)):
+        per = [at[rid, alpha(rid)] for rid in rids]
+        p, n = bootstrap(np.array([x[0] for x in per])), bootstrap(np.array([x[1] for x in per]))
+        lines.append(f"| sbert + {other}, {name} | {p[0]:.2f} ({p[1]:.2f} to {p[2]:.2f}) | {n[0]:.2f} ({n[1]:.2f} to {n[2]:.2f}) |")
+    chosen = sorted(picked.values())
+    return lines, f"{other}: alpha chosen {chosen[0]} to {chosen[-1]}, median {np.median(chosen):.1f}"
 
 
 def onet_codes(titles):
@@ -149,7 +199,7 @@ if __name__ == "__main__":
     resumes = [r for r in pipeline.read("resumes.csv") if r["resume_id"] in chosen]
     jobs = pipeline.read("postings.csv")
     have = skills_by_doc(file)
-    ranked = rank_all(resumes, jobs, have)
+    ranked, scores = rank_all(resumes, jobs, have)
 
     # The judging sheet: every pooled (resume, job) pair once, with no method shown.
     sheet_path = OUT / "judging_sheet.csv"
@@ -159,21 +209,22 @@ if __name__ == "__main__":
     seen = set(zip(sheet.resume_id, sheet.job_id)) if len(sheet) else set()
     pool = {(rid, j) for m in METHODS for rid, js in ranked[m].items() for j in js}
     new = sorted(pool - seen)
+    pd.DataFrame(sorted(pool), columns=["resume_id", "job_id"]).to_csv(OUT / "pool.csv", index=False)  # this run's pairs, for judge_copy.py
     random.Random(SEED).shuffle(new)
     added = pd.DataFrame([{"resume_id": rid, "resume_title": titles[rid],
                            "resume_skills": ", ".join(sorted(have.get(rid, ()))[:25]),
                            "job_id": j, "job_title": by_job[j]["title"],
                            "company": by_job[j]["company_name"], "location": by_job[j]["location"],
                            "job_text": " ".join(by_job[j]["description"].split())[:400],
-                           **{c: "" for c in JUDGES}} for rid, j in new])
+                           **{c: "" for c in (LLM, HUMAN)}} for rid, j in new])
     sheet = pd.concat([sheet, added], ignore_index=True).fillna("")
     sheet.to_csv(sheet_path, index=False)
 
     lines = [f"# E2 results: matching, skills from `{file}`", "",
              f"{len(resumes)} resumes (10 IT, 10 Engineering, no gold documents), ranked against "
              f"{len(jobs)} postings. Top {K} per method, {len(pool)} pooled pairs in this run.",
-             f"Hybrid uses alpha = {ALPHA}, not tuned yet. The graph arm (LightGCN) is not built yet; "
-             "skill overlap stands in for the graph score.", ""]
+             f"Both hybrids use alpha = {ALPHA}; a tuned alpha is in the last table. hybrid adds skill overlap to Sentence-BERT; "
+             "hybrid_gcn adds the LightGCN score instead. The 20 E2 resumes are not in LightGCN's training graph.", ""]
 
     onet = {}
     if ONET_TITLES.exists():
@@ -192,22 +243,32 @@ if __name__ == "__main__":
         lines += ["", "How each resume title was mapped is in `onet_labels.csv`. Titles such as "
                   "\"Objective\" or \"ENGINEERING TECH\" map poorly, so treat these numbers as a rough first look.", ""]
 
-    # One judge on a pair: their label. Two judges: their label if they agree, else O*NET decides.
-    labels, judged, judges = {}, set(), set()
-    for _, row in sheet.iterrows():
-        votes = {j: int(row[j]) for j in JUDGES if row[j] != ""}
-        if votes:
-            judges |= set(votes)
-            judged.add((row.resume_id, row.job_id))
-            label = next(iter(votes.values())) if len(set(votes.values())) == 1 else onet.get(row.resume_id, {}).get(row.job_id, 0)
-            labels.setdefault(row.resume_id, {})[row.job_id] = label
+    # The tables score the LLM judge's labels. A person's marks only measure agreement with it.
+    marked = sheet[sheet[LLM] != ""]
+    judged = set(zip(marked.resume_id, marked.job_id))
+    labels = {}
+    for rid, j, v in zip(marked.resume_id, marked.job_id, marked[LLM]):
+        labels.setdefault(rid, {})[j] = int(v)
     if judged:
-        who = " and ".join(sorted(j.removeprefix("judge_") for j in judges))
-        lines += table(ranked, labels, f"Judged relevance (judged by {who}; an unjudged pair counts as not a fit)", judged)
+        lines += table(ranked, labels, "Judged relevance (labels from an LLM judge; an unjudged pair counts as not a fit)", judged)
+        both = marked[marked[HUMAN] != ""]
+        lines += ["", JUDGE_NOTE + (" " if len(both) else "") + (
+            f"A person marked {len(both)} of the pairs without seeing the LLM judge's labels: they agree on "
+            f"{(both[LLM] == both[HUMAN]).sum()} ({(both[LLM] == both[HUMAN]).mean():.0%}), Cohen's kappa "
+            f"{cohen_kappa_score(both[LLM], both[HUMAN]):.2f}." if len(both) else "")]
         unjudged = len(pool - judged)
         lines += ["", f"{len(pool) - unjudged} of this run's {len(pool)} pooled pairs are judged."
                   + (f" {unjudged} are new and still need a judgment (empty rows in `judging_sheet.csv`), "
                      "so arms with unjudged pairs are scored too low for now." if unjudged else "")]
+        ids = [j["job_id"] for j in jobs]
+        rows, notes = [], []
+        for other in ("skills", "lightgcn"):
+            r, note = tuned(scores, other, labels, resumes, ids)
+            rows, notes = rows + r, notes + [note]
+        lines += ["", "### Tuning alpha, leaving one resume out (condensed lists: only judged pairs are ranked)", "",
+                  "alpha 1 is Sentence-BERT alone and alpha 0 the other score alone. These numbers rank judged pairs "
+                  "only. While some top-10 pairs are unjudged they run higher than the table above; once all are judged the alpha 0.5 rows match it.", "",
+                  "| Method | P@5 (95% CI) | nDCG@10 (95% CI) |", "|---|---|---|"] + rows + ["", "; ".join(notes) + "."]
     else:
         lines += ["### Judged relevance", "", "Not scored yet: nobody has judged any pair."]
 

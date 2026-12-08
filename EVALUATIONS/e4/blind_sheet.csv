@@ -1,0 +1,1053 @@
+question_id,question,answer_A,answer_B,grader_1,grader_2,grader_human
+83816738-match,Which jobs fit me best?,"Based on your resume, I've identified some job roles that fit you best. Here are a few suggestions:
+
+1. **Test Automation Engineer**: With your experience in creating a test automation framework using Selenium, Java, and Spring Boot, you're well-suited for a test automation engineer role.
+2. **Java Full Stack Developer**: Your experience in Java, Spring, and various front-end technologies like AngularJS, ReactJS, and Bootstrap makes you a strong candidate for a Java full stack developer role.
+3. **Software Developer**: Your experience in developing applications using Java, Spring, and other technologies, as well as your experience with Agile methodologies, makes you a good fit for a software developer role.
+4. **Quality Assurance Engineer**: Your experience in automation testing, Cucumber, and Jenkins makes you a strong candidate for a quality assurance engineer role.
+5. **DevOps Engineer**: Your experience with continuous integration tools like Jenkins, build tools like Maven and Gradle, and version control systems like Git and SVN makes you a good fit for a DevOps engineer role.
+
+In terms of specific industries, you may be a good fit for:
+
+1. **Technology and Software**: With your experience in software development, testing, and automation, you may be a good fit for a technology or software company.
+2. **Financial Services**: Your experience with Java, Spring, and other technologies makes you a strong candidate for a financial services company that requires robust software solutions.
+3. **E-commerce**: Your experience with web development, testing, and automation makes you a good fit for an e-commerce company that requires a strong online presence.
+
+Some companies that may be a good fit for you include:
+
+1. **Tech giants like Amazon, Google, or Microsoft**: These companies often have a wide range of job openings in software development, testing, and automation.
+2. **Financial services companies like JPMorgan Chase or Goldman Sachs**: These companies often require robust software solutions and may have job openings in software development, testing, and automation.
+3. **E-commerce companies like Amazon or eBay**: These companies often require a strong online presence and may have job openings in web development, testing, and automation.
+
+Keep in mind that these are just suggestions based on your resume, and there are many other job roles and companies that may be a good fit for you. I recommend researching job openings and networking with professionals in your desired field to learn more about opportunities.","Roles that fit you best are software engineer, full stack developer, and Java developer, given your experience with Java, Spring, and JavaScript.
+
+Here are some live postings that match your skills:
+* **Software Engineer, Backend at Vercel**: You have JavaScript, JSON, and React, and it also asks for TypeScript and Node.js.
+* **Sr. Staff Software Engineer (Full-Stack) at Zscaler**: You have React, Spring Boot, AWS, Oracle Java, JavaScript, and HTML5, and it also asks for REST API and Apache Kafka.
+* **Staff Software Engineer, Core Infrastructure at Okta**: You have MySQL, REST, Spring, Spring Boot, and Hibernate, and it also asks for Redis and Docker.",A,A,
+83816738-advice,What skills should I learn next?,"You should consider learning the following skills to enhance your career prospects. 
+* **Kubernetes**: 5 live postings for your role ask for it, with a median yearly pay of $224,000, and it builds on your existing knowledge of distributed systems.
+* **Go**: 4 live postings for your role ask for it, with a median yearly pay of $142,000, and it builds on your existing knowledge of programming languages like Java.
+* **TypeScript**: 3 live postings for your role ask for it, with a median yearly pay of $245,000, and it builds on your existing knowledge of JavaScript.","Based on your resume, you have a strong foundation in Java, Spring, and related technologies. To further enhance your skills and stay competitive in the industry, I recommend learning the following:
+
+1. **Cloud Native Technologies**: Since you have experience with AWS, consider diving deeper into cloud-native technologies like:
+	* Kubernetes (container orchestration)
+	* Docker (containerization)
+	* Serverless computing (e.g., AWS Lambda, Azure Functions)
+2. **DevOps and CI/CD**: Build on your experience with Jenkins, Git, and Maven by learning:
+	* Docker-based CI/CD pipelines
+	* Kubernetes-based deployments
+	* Monitoring and logging tools (e.g., Prometheus, Grafana, ELK Stack)
+3. **Machine Learning and Artificial Intelligence**: Expand your skill set to include:
+	* Python programming (a popular language for ML/AI)
+	* TensorFlow, PyTorch, or scikit-learn (popular ML libraries)
+	* Natural Language Processing (NLP) or Computer Vision
+4. **Modern Frontend Development**: While you have experience with ReactJS, AngularJS, and other frontend technologies, consider learning:
+	* Modern frontend frameworks like Vue.js, Svelte, or Next.js
+	* WebAssembly (WASM) and its applications
+	* Progressive Web Apps (PWAs)
+5. **Cybersecurity**: As a developer, it's essential to have a basic understanding of cybersecurity concepts:
+	* Secure coding practices
+	* Threat modeling and vulnerability assessment
+	* Compliance and regulatory requirements (e.g., GDPR, HIPAA)
+6. **Data Science and Analytics**: Learn to work with:
+	* Data visualization tools (e.g., Tableau, Power BI)
+	* Data warehousing and ETL (Extract, Transform, Load) processes
+	* Statistical analysis and data modeling
+
+These skills will not only enhance your current profile but also open up new opportunities in the industry. Focus on one or two areas that interest you the most and start learning.",A,A,A
+83816738-resume,How can I make my resume stronger?,"To make your resume stronger, consider the following:
+* **Quantify Achievements**: Add specific numbers and metrics to demonstrate the impact of your work, such as ""increased test automation efficiency by (your number)% through framework optimization"" or ""improved code quality by (your number)% through rigorous testing and refactoring"".
+* **Emphasize Transferable Skills**: Highlight your versatile skill set, including programming languages like **Java**, **JavaScript**, and **SQL**, as well as frameworks like **Spring** and **React**.
+* **Highlight Soft Skills**: Emphasize your experience working in **Agile** environments, specifically **Scrum**, and your ability to collaborate with teams, including **QA** and **client interactions**.
+* **Reorganize Work Experience**: Consider reorganizing your work experience to focus on achievements and impact rather than just listing job responsibilities, such as highlighting your role in developing a **Test Automation Framework**.
+* **Add Relevant Projects**: Include relevant personal or academic projects that demonstrate your skills and passion for software development, such as the **Android controlled robot** project.","Based on your resume, here are some suggestions to make it stronger:
+
+1. **Tailor your objective**: Your summary section seems to be a general overview of your skills and experience. Consider tailoring it to the specific job you're applying for, highlighting the skills and experience that match the job requirements.
+
+2. **Use specific numbers and metrics**: Instead of just stating your responsibilities, try to quantify your achievements. For example, in your first experience section, you could mention ""Improved test automation efficiency by 30% by leveraging Selenium WebDriver and Spring Boot"" or ""Reduced test execution time by 25% by implementing parallel testing using Selenium Grid"".
+
+3. **Emphasize achievements over responsibilities**: While your experience sections are well-structured, they tend to focus on your responsibilities rather than your achievements. Try to focus on the impact you made in each role, and how you added value to the organization.
+
+4. **Use action verbs consistently**: You're using a mix of action verbs like ""Created"", ""Extensively used"", ""Leveraged"", and ""Worked"". Try to stick to a consistent set of action verbs throughout your resume, such as ""Developed"", ""Improved"", ""Increased"", and ""Enhanced"".
+
+5. **Remove unnecessary sections**: Your resume has a lot of sections, including ""Honours and Distinction"", ""Extra-Curricular Activities"", and ""Website and Links"". Consider removing some of these sections or condensing them to make your resume more concise.
+
+6. **Use a standard font and formatting**: Your resume seems to be well-formatted, but make sure to use a standard font like Arial, Calibri or Helvetica, and consistent font sizes throughout.
+
+7. **Proofread**: Finally, make sure to proofread your resume multiple times to catch any typos or grammatical errors.
+
+8. **Consider adding a separate section for technical skills**: You have a long list of technical skills, which can be overwhelming. Consider breaking them down into separate sections, such as ""Programming Languages"", ""Frameworks"", ""Databases"", etc.
+
+9. **Use relevant keywords**: Many companies use applicant tracking systems (ATS) to screen resumes before they even reach a human recruiter. Make sure to include relevant keywords from the job description in your resume, especially in your summary and experience sections.
+
+10. **Get feedback**: Finally, consider getting feedback from friends, family, or a career counselor to help you improve your resume.
+
+By implementing these suggestions, you can make your resume stronger and more effective at showcasing your skills and experience to potential employers.",A,A,A
+83816738-company,What can you tell me about Leidos as an employer?,"Leidos is a well-established company in the IT industry. As a career coach, I can provide you with some general information about Leidos as an employer.
+
+### Company Overview 
+
+Leidos is a Fortune 500 company that provides information technology, engineering, and science solutions to a wide range of industries, including defense, intelligence, civil, and health. With a global presence, Leidos has a diverse workforce and a strong reputation for innovation and customer satisfaction.
+
+### Company Culture 
+
+Leidos is known for its collaborative and dynamic work environment. The company values innovation, teamwork, and employee development, providing opportunities for growth and professional advancement. Leidos has a strong commitment to diversity, equity, and inclusion, fostering a culture of respect and empathy.
+
+### Benefits and Perks 
+
+Leidos offers a comprehensive benefits package, including:
+
+* Competitive salary and bonuses
+* Health, dental, and vision insurance
+* Retirement savings plans (401(k) and company match)
+* Paid time off (vacation, sick leave, and holidays)
+* Professional development opportunities (training, mentorship, and education assistance)
+* Flexible work arrangements (remote work, flexible hours)
+
+### Career Opportunities 
+
+Leidos has a wide range of job openings across various disciplines, including:
+
+* IT and software development
+* Engineering (aerospace, mechanical, electrical, etc.)
+* Science (data analytics, biometrics, etc.)
+* Cybersecurity
+* Project management
+
+### Employee Reviews 
+
+According to various review platforms, Leidos employees generally praise the company's:
+
+* Collaborative and supportive work environment
+* Opportunities for growth and professional development
+* Competitive compensation and benefits
+* Diverse and inclusive culture
+
+However, some employees also mention:
+
+* High workload and tight deadlines
+* Limited work-life balance
+* Bureaucratic processes and red tape
+
+### How Your Resume Aligns with Leidos 
+
+Based on your resume, it appears that you have a strong background in software development, testing, and automation, with experience in Java, Spring, and Agile methodologies. Your experience in developing microservices, web interfaces, and mobile applications could be relevant to Leidos' IT and software development projects.
+
+To increase your chances of getting hired by Leidos, consider:
+
+* Tailoring your resume and cover letter to specific job openings
+* Researching the company's current projects and initiatives
+* Preparing to discuss your experience and skills in software development, testing, and automation
+* Showcasing your ability to work in a team environment and adapt to new technologies and challenges
+
+Overall, Leidos seems to be a reputable and innovative company that values its employees and offers opportunities for growth and development. If you're interested in working for Leidos, I recommend exploring their job openings and tailoring your application materials to showcase your relevant skills and experience.","Leidos is a Fortune 500 company headquartered in Reston, Virginia, with 47,000 employees supporting government and commercial customers. 
+Here are some key facts about Leidos as an employer:
+* **Meaningful Work**: Leidos employees perform challenging and impactful work aligned with customers' missions.
+* **Company Culture**: The company has been cited for the meaningful work employees perform, making it a desirable place to work and stay.
+* **Revenue**: Leidos reported annual revenues of approximately $14.4 billion (fiscal year 2022) or $17.2 billion (source not dated).
+* **Industry**: Leidos is an industry and technology leader in defense, aviation, information technology, and biomedical research.
+* **Solutions**: The company delivers solutions at the intersection of national security, health, and critical infrastructure.",B,B,B
+83816738-fit,"Am I a good fit for this job?
+
+Jr Java Developer (Entry Level) at Leidos
+
+Description
+
+Entry-level Java Developers currently in the Baltimore MD area – Unleash Your Potential
+
+At Leidos, we deliver innovative solutions through the efforts of our diverse and talented people who are dedicated to our customers’ success. We empower our teams, contribute to our communities, and operate sustainable. Everything we do is built on a commitment to do the right thing for our customers, our people, and our community. Our Mission, Vision, and Values guide the way we do business.
+
+Your greatest work is ahea","Based on the job description for the Jr Java Developer (Entry Level) at Leidos, I'll analyze your resume to determine if you're a good fit for this position.
+
+**Matching Qualifications:**
+
+1. **Education:** You have a Master's degree in Computer Science from Lamar University, which is a related discipline. Your Bachelor's degree in Electronics and Communication Engineering from Tribhuvan University is also relevant.
+2. **Java Development Experience:** You have experience in Java development, including Java/J2EE, Spring Framework, and Java-based applications.
+3. **Programming Skills:** You have skills in JavaScript, HTML, CSS, and SQL, which are mentioned in the job description.
+4. **Agile Development:** You have experience working in Agile environments, which is a plus.
+
+**Gaps in Qualifications:**
+
+1. **Experience:** You have more than 2 years of professional experience, whereas the job requires less than 2 years. However, your experience is still relevant, and you can highlight your transferable skills.
+2. **Specific Technologies:** While you have experience with some of the mentioned technologies, such as Java, Spring, and Agile, you may not have direct experience with all the specific tools and technologies listed, like Apache Axis, Apache CXF, JAX-WS, and Spring Cloud.
+
+**Strengths:**
+
+1. **Diverse Experience:** You have experience in various domains, including test automation, full-stack development, and Java development.
+2. **Strong Technical Skills:** Your resume showcases a strong foundation in programming languages, frameworks, and technologies.
+3. **Soft Skills:** You have excellent communication skills, and experience working in team-based and self-managed projects.
+
+**Recommendation:**
+
+While you may not perfectly match the job requirements, your experience and skills are still relevant. You can highlight your transferable skills, such as:
+
+* Java development experience
+* Agile environment experience
+* Strong technical skills
+* Excellent communication skills
+
+To increase your chances of getting selected, you can:
+
+* Emphasize your relevant experience and skills in your cover letter and resume.
+* Be prepared to explain how your skills can be applied to the specific job requirements.
+* Showcase your enthusiasm for learning and growing in the role.
+
+Overall, you are a good fit for this job, but you may need to address the gaps in qualifications and highlight your strengths to stand out as a strong candidate.","You match 19 out of 50 skills required for this job. 
+
+**Where you match**
+* **Agile** 
+You have experience in Agile methodology environments. 
+The job requires familiarity with Agile Software Development methodologies.
+* **Oracle Java** 
+You have experience serving as a key contributor across all software development life cycle phases using Java/J2EE technologies. 
+The job requires development skills on Java EE Technologies.
+* **Spring Boot** 
+You have experience developing Microservices with Spring Boot. 
+The job requires experience with Spring Boot Micro services.
+* **JavaScript** 
+You have experience developing Web interfaces using JavaScript. 
+The job requires development skills on JavaScript.
+* **Structured query language SQL** 
+You have experience with SQL. 
+The job requires experience with SQL.
+* **Apache Maven** 
+You have experience with build tools like Maven. 
+The job requires experience with MAVEN.
+* **Jenkins** 
+You have experience leveraging Jenkins to build automated tests project. 
+The job requires development skills on Jenkins.
+* **Atlassian JIRA** 
+You have experience working with JIRA tool. 
+The job requires experience with Jira.
+* **HTML5** 
+You have experience developing Web interfaces using HTML5. 
+The job requires experience with HTML5.
+* **CSS3** 
+You have experience developing Web interfaces using CSS3. 
+The job requires experience with CSS3.
+* **Bootstrap** 
+You have experience developing Web interfaces using Bootstrap. 
+The job requires experience with Bootstrap.
+* **jQuery** 
+You have experience developing Web interfaces using jQuery. 
+The job requires experience with jQuery.
+* **Amazon Web Services AWS software** 
+You have experience with AWS. 
+The job requires experience with AWS.
+* **Extensible markup language XML** 
+You have experience with XML. 
+The job requires experience with XML.
+* **Eclipse** 
+You have experience with Eclipse. 
+The job requires experience with Eclipse.
+
+**What is missing**
+* **API design** 
+The job requires experience with API Design. 
+No information is available on your experience with API design.
+* **Database operations** 
+The job requires experience with database operations. 
+No information is available on your experience with database operations.
+* **Unit testing software** 
+The job requires experience with unit testing of Java technology-based applications. 
+You have experience with unit testing software, but details are limited.",A,A,A
+26746496-match,Which jobs fit me best?,"Roles that fit you best are software engineer, software developer, and back-end developer, given your skills in C#, .NET, and JavaScript.
+
+Here are some job postings that match your skills:
+* **Full Stack Software Engineer (Starlink) at SpaceX**: You have C#, .NET, and JavaScript, and this job also asks for TypeScript and React.
+* **Senior Software Engineer, Identity & Access Management (FedRamp) at MongoDB**: You have C# and JavaScript, and this job also asks for OAuth and SSO.","Based on your resume, here are some job roles that fit you best:
+
+1. **.NET Developer**: With your experience in .NET technologies, C#, ASP.NET, and SQL Server, you're a strong candidate for .NET developer positions.
+2. **Software Engineer**: Your background in software development, SDLC, and Agile methodologies make you a suitable candidate for software engineering roles.
+3. **Database Analyst/Programmer**: Your experience in database development, data retrieval, and manipulation using ADO.NET, Entity Framework, and SQL Server makes you a good fit for database analyst/programmer positions.
+4. **Web Developer**: Your skills in front-end development, JavaScript, jQuery, CSS, and HTML make you a suitable candidate for web development roles.
+5. **Technical Lead/Team Lead**: With your experience in leading projects, working with cross-functional teams, and participating in daily scrums, you may be a good fit for technical lead or team lead positions.
+
+Some potential job titles that may match your skills and experience include:
+
+* .NET Software Engineer
+* Web Application Developer
+* Database Developer
+* Technical Lead
+* Software Engineer - Front End
+* .NET Developer - Back End
+
+Some potential industries that may be a good fit for you include:
+
+* Technology
+* Software development
+* Web development
+* Financial services
+* Healthcare
+* Education
+
+Keep in mind that these are just suggestions based on your resume, and the best job fit will depend on your specific interests, skills, and career goals.
+
+What type of job are you interested in? Do you have any specific industry or job function in mind?",A,A,A
+26746496-advice,What skills should I learn next?,"You should consider learning the following skills next: 
+* **TypeScript**: asked for in 6 of the 10 live postings on company job boards for ""software engineer"" or ""software developer"" or ""back end developer"" roles, with a median yearly pay of $216,000, and builds on your existing **JavaScript** skills
+* **React**: asked for in 4 of the 10 live postings on company job boards for ""software engineer"" or ""software developer"" or ""back end developer"" roles, with a median yearly pay of $187,000, and builds on your existing **JavaScript** skills
+* **Python**: asked for in 4 of the 10 live postings on company job boards for ""software engineer"" or ""software developer"" or ""back end developer"" roles, with a median yearly pay of $152,000","Based on your resume, you have a strong foundation in .NET development, specifically with C#, ASP.NET, and SQL Server. To stay competitive and expand your skill set, I recommend learning the following skills:
+
+1. **Cloud technologies**: As more companies move to the cloud, knowledge of cloud platforms like Azure, AWS, or Google Cloud can be beneficial. You can start with Azure, as you already have experience with .NET.
+2. **Modern front-end frameworks**: While you have experience with JavaScript, jQuery, and Bootstrap, learning modern front-end frameworks like React, Angular, or Vue.js can help you stay up-to-date with industry trends.
+3. **Containerization and orchestration**: Knowledge of containerization using Docker and orchestration using Kubernetes can be valuable in a .NET development environment.
+4. **DevOps tools**: Familiarize yourself with DevOps tools like Jenkins, Azure DevOps, or TeamCity to improve your understanding of continuous integration and continuous deployment (CI/CD) pipelines.
+5. **Machine learning and artificial intelligence**: As AI and ML continue to grow, having a basic understanding of these concepts and how to integrate them with .NET can be a valuable asset.
+6. **NoSQL databases**: While you have experience with SQL Server, learning NoSQL databases like MongoDB, Cosmos DB, or RavenDB can help you work with different data storage solutions.
+7. **Security and compliance**: As security and compliance become increasingly important, learning about .NET security best practices, threat modeling, and compliance frameworks like GDPR or HIPAA can be beneficial.
+
+In terms of specific technologies, you may want to explore:
+
+* .NET Core or .NET 5/6
+* ASP.NET Core
+* Entity Framework Core
+* Azure Functions or Serverless architecture
+* GraphQL
+
+To get started, I recommend:
+
+* Online courses: Udemy, Coursera, edX, or Pluralsight
+* Microsoft Learn (formerly Microsoft Virtual Academy)
+* .NET documentation and tutorials
+* Industry blogs and podcasts (e.g., .NET Rocks, The .NET Show)",A,A,
+26746496-resume,How can I make my resume stronger?,"Based on your resume, here are some suggestions to make it stronger:
+
+1. **Tailor your objective**: Your summary section seems to be a general overview of your skills and experience. Consider tailoring it to the specific job you're applying for, highlighting the skills and experience that match the job requirements.
+2. **Use specific numbers and metrics**: Instead of just listing your responsibilities, try to quantify your achievements. For example, instead of saying ""Improved application performance,"" say ""Improved application performance by 30% through optimization techniques.""
+3. **Emphasize achievements over responsibilities**: While it's good to list your responsibilities, it's even more important to highlight your achievements and the impact you made in your previous roles. Focus on the results you achieved and how they contributed to the organization's goals.
+4. **Use action verbs**: Use action verbs like ""Designed,"" ""Developed,"" ""Implemented,"" and ""Managed"" to describe your experience and achievements.
+5. **Remove unnecessary words**: Remove unnecessary words like ""involved in,"" ""responsible for,"" and ""duties of."" Instead, use direct and concise language to describe your experience.
+6. **Use a standard font and formatting**: Use a standard font like Arial, Calibri or Helvetica and formatting throughout your resume. Avoid using too many different fonts and font sizes.
+7. **Highlight transferable skills**: Highlight transferable skills that can be applied to different industries and roles, such as problem-solving, communication, and teamwork.
+8. **Consider adding a separate section for certifications**: If you have any relevant certifications, consider adding a separate section to highlight them.
+9. **Use keywords**: Use keywords related to the job you're applying for in your resume, especially in your summary and skills section. This will help your resume pass through applicant tracking systems (ATS) and catch the eye of the hiring manager.
+10. **Proofread**: Finally, proofread your resume multiple times to catch any spelling, grammar, or formatting errors.
+
+Additionally, here are some specific suggestions based on your resume:
+
+* Consider adding a separate section for your technical skills, and organize them by category (e.g. programming languages, databases, etc.).
+* In your experience section, try to focus more on the specific technologies and tools you used, and how you used them to achieve specific results.
+* Consider adding more details about your education, such as relevant coursework or academic projects.
+
+Overall, your resume provides a good overview of your experience and skills, but could benefit from some refinement to make it more effective at showcasing your strengths and achievements. 
+
+Here is an example of how you can revise your summary:
+
+**Summary:**
+Highly motivated .NET developer with 2 years of experience in front-end development, software development life cycle (SDLC), and Scrum Agile methodologies. Proficient in C#, ASP.NET, ASP.NET MVC, JavaScript, jQuery, CSS, Bootstrap CSS, HTML, XML, and AJAX. Strong experience in data retrieval and manipulation using ADO.NET data objects, Entity Framework, and LINQ. Proven ability to work in a team environment and deliver high-quality software solutions on time.
+
+This revised summary is more concise and focused on your key strengths and experience. It also uses more active language to make it more engaging. 
+
+Here is an example of how you can revise your experience section:
+
+**Database Programmer/Analyst (.NET Developer)**
+**Jun 2014 - Feb 2016**
+**Company Name - City, State**
+
+* Designed and developed multiple .NET-based applications using C#, ASP.NET, and SQL Server, resulting in a 25% increase in application performance.
+* Implemented automated testing and deployment scripts using PowerShell and TFS, reducing deployment time by 50%.
+* Collaborated with cross-functional teams to identify and prioritize project requirements, and delivered high-quality software solutions on time.
+
+This revised experience section is more focused on specific achievements and uses more active language to make it more engaging. It also uses more concise language to make it easier to read. 
+
+By following these suggestions, you can make your resume stronger and more effective at showcasing your strengths and achievements.","* **Quantify Achievements**: You can make your resume stronger by adding specific numbers and metrics to demonstrate the impact of your work, such as ""increased efficiency by (your number)% through optimization of database queries"" or ""developed a web application that served over 1,000 users"". 
+* **Emphasize Transferable Skills**: Highlight transferable skills that can be applied across different industries and roles, such as problem-solving, teamwork, and communication.
+* **Use Action Verbs**: Use action verbs like ""Designed"", ""Developed"", and ""Improved"" to begin bullet points and make your resume more dynamic, as seen in your experience with "".NET based solutions"" and ""data retrieval and manipulation using ADO.Net data objects"".",B,B,B
+26746496-company,What can you tell me about CNA Search as an employer?,"I'm happy to help you with your question about CNA Search as an employer, but I have to say that I don't see any information about CNA Search in your resume. It seems like you've provided your resume, but I don't see any direct connection to CNA Search.
+
+However, I can suggest that if you're interested in learning more about CNA Search as an employer, I can provide some general guidance on how to research a company.
+
+To research CNA Search as an employer, you may want to:
+
+1. Check their official website: Look for a careers or about us page to get an overview of the company culture, values, and mission.
+2. Review job postings: Check job boards like Indeed, LinkedIn, or Glassdoor to see what types of positions CNA Search is hiring for and what qualifications they're looking for.
+3. Look up reviews: Check websites like Glassdoor, Indeed, or LinkedIn to see what current or former employees have to say about working for CNA Search.
+4. Check social media: Look up CNA Search's social media profiles to get a sense of their company culture and values.
+
+If you have a specific question about CNA Search or if there's something specific you're looking for, feel free to ask and I'll do my best to help.
+
+Now, if you'd like, I can also review your resume and provide some feedback on how to improve it or how to tailor it to a specific job application. Just let me know!","CNA Search specializes in placing permanent or contract personnel in technical, analytical, and marketing areas, particularly in Information Systems. 
+* **Information Systems**: CNA Search places personnel in this area.
+* **Technical Roles**: They have postings for various technical roles, including Data Scientist, Project Manager, and Developer.
+* **In-Demand Skills**: Their postings most frequently require skills in .NET, ASP.NET Core, C#, CSS3, Data analysis software, and XML.
+* **Industry Focus**: CNA Search focuses on technical, analytical, and marketing areas, not healthcare or insurance.",B,B,
+26746496-fit,"Am I a good fit for this job?
+
+Web Application Developer at CNA Search
+
+CNA Search is seeking a REMOTE Senior Web Application Developer for a Direct hire position (Must live in United States and Proof of Residency). Only GC or USC not able to sponsor nor H4, L2 etc.... Only GC or USC please read East Coast Coding time again Must Code on East Coast 
+The Senior Web Application Developer will be responsible for development, web services development, database design and deployment. Performing system updates, regular security and vulnerability scans, manage large datasets, handle high server loads ","Based on your resume, you appear to be a good fit for the Senior Web Application Developer position at CNA Search. Here's a breakdown of your relevant skills and experience:
+
+**Matching skills:**
+
+1. Programming languages: You have experience with C#, .NET, JavaScript, CSS, HTML, and SQL, which are all mentioned in the job requirements.
+2. Web development: You have worked on various web development projects, including Atlas, Occupational Therapy, AppInventory, and GoAdmin, which demonstrate your experience with web application design, development, and deployment.
+3. Database experience: You have worked with SQL Server, Entity Framework, and ADO.NET, which align with the job requirements for MS SQL Server database queries and database architecture.
+4. Agile development: You have experience with Agile methodologies, which is mentioned in the job requirements as familiarity with each step of a software development lifecycle.
+
+**Gaps in experience:**
+
+1. Years of experience: The job requires 4+ years of experience, and you have 2 years of experience. However, your experience is still relevant, and you can highlight your achievements and skills to demonstrate your potential.
+2. Cloud server architecture: You don't mention experience with cloud server architecture, but you can highlight your experience with scalable solutions and high availability web applications.
+3. GIT and source code management: You mention experience with Tortoise SVN and GitHub, which is close to GIT, but not exactly the same.
+
+**Tips for the application:**
+
+1. Emphasize your relevant experience and skills in your cover letter and resume.
+2. Highlight your achievements and accomplishments in your previous projects, such as improving performance, scalability, and security.
+3. Be prepared to discuss your experience with cloud server architecture and GIT in more detail during an interview.
+4. Showcase your knowledge of web accessibility standards, web security best practices, and responsive web design.
+
+Overall, you have a good foundation of skills and experience that align with the job requirements. With some preparation and highlighting of your strengths, you can increase your chances of success in the application process.","You match 9 out of 22 required skills for this job. 
+
+**Where you match**
+* **C#**: Your resume shows experience with C#, and the job requires strong experience in C#.
+* **JavaScript**: Your resume shows experience with JavaScript, and the job requires strong experience in JavaScript.
+* **SQL**: Your resume shows experience with Structured query language SQL, and the job requires strong experience in MS SQL Server database queries.
+* **.NET**: Your resume shows experience with .NET, and the job requires strong experience in .NET Environment.
+* **HTML**: Your resume shows experience with Hypertext markup language HTML, and the job requires experience with HTML.
+* **CSS**: Your resume shows experience with Cascading style sheets CSS, and the job requires experience with CSS.
+* **ASP.NET**: Your resume shows experience with Microsoft ASP.NET, and the job requires experience with ASP.NET.
+* **XML**: Your resume shows experience with Extensible markup language XML, and the job requires experience with XML.
+
+**What is missing**
+* **ASP.NET Core**: The job requires experience with ASP.NET Core, but it's not in your resume.
+* **Git**: The job requires experience with GIT and source code management, but it's not in your resume.
+* **Domain Driven Design**: The job requires experience with Domain Driven design, but it's not in your resume.",B,B,B
+19796840-match,Which jobs fit me best?,"Based on your resume, I've identified the top 3 jobs that fit you best, along with specific examples of how your skills and experience align with each job:
+
+### 1. **IT Auditor**
+
+As an IT Auditor at your current company, you have gained significant experience in:
+
+* Participating in annual risk assessments and audit planning processes
+* Conducting IT audits and reviews, including user access, database and service configurations, security, and policy and procedural compliance
+* Performing IT project pre and post-audit assessments
+
+Your skills in PeopleSoft HCM, PeopleSoft Financials, PeopleTools, SQL Developer, and MS Office are highly relevant to this role. For example, your experience with PeopleSoft HCM 8.8/9.x and PeopleSoft Financials 8.8/9.x demonstrates your ability to audit and review IT systems.
+
+### 2. **Information Security Analyst**
+
+In your previous roles, you have demonstrated expertise in:
+
+* Implementing and managing security initiatives for PeopleSoft HRMS, PeopleSoft Financials, and Workday HCM
+* Conducting cybersecurity assessments and risk management
+* Ensuring compliance with regulatory requirements, such as SOX and Data Privacy
+
+Your experience with security tools like Dell Stat, HP Application Lifecycle Management, and Oracle Enterprise Manager is highly relevant to this role. For instance, your use of Dell Stat 5.6/5.7 for data migrations and security assessments showcases your ability to analyze and mitigate security risks.
+
+### 3. **ERP Security Administrator**
+
+As a PeopleSoft Security Administrator III and Sr. ERP Security Analyst/Team Lead/Project Lead, you have gained extensive experience in:
+
+* Managing user security and access for ERP systems like PeopleSoft and Workday
+* Configuring and maintaining security roles, permission lists, and row-level security
+* Collaborating with stakeholders to ensure security and compliance
+
+Your skills in PeopleSoft, Workday, and security administration are highly transferable to this role. For example, your experience with PeopleSoft 9.2 PeopleTools framework and Workday HCM demonstrates your ability to provision user security and functional support for ERP systems.
+
+These jobs play to your strengths in:
+
+* IT auditing and risk management
+* Information security and compliance
+* ERP security administration and management
+
+To further explore these career paths, consider the following next steps:
+
+* Research the job requirements and responsibilities for each role to gain a deeper understanding of the skills and qualifications needed
+* Network with professionals in these roles to learn more about their experiences and gain insights into the field
+* Update your resume and online profiles to highlight your relevant skills and experience
+* Pursue additional training or certifications to enhance your skills and competitiveness in the job market
+
+By taking these steps, you can position yourself for success in these roles and continue to grow and develop in your career.","Roles that fit you best are IT Manager, Software Engineer, and Data Analyst, as you have skills in IT audit, SOX, and Structured query language SQL, which are common in these positions.
+
+* **Associate Manager, SOX and Internal Controls** at **Coinbase**: You have SOX, IT audit, and Structured query language SQL, and this job also asks for internal controls and IT General Controls.",B,B,B
+19796840-advice,What skills should I learn next?,"Based on your resume, you have a strong background in IT auditing, PeopleSoft, and security administration. To further enhance your skills and stay relevant in the industry, I recommend considering the following:
+
+1. **Cloud-based technologies**: Familiarize yourself with cloud-based ERP systems, such as Oracle Cloud, SAP Cloud, or Microsoft Dynamics 365. This will help you stay current with industry trends and expand your skill set.
+2. **Cybersecurity**: As a security administrator, you already have a strong foundation in security. Consider learning more about:
+	* Threat intelligence and risk management
+	* Incident response and management
+	* Compliance and regulatory requirements (e.g., GDPR, HIPAA)
+	* Cloud security and security-as-a-service (SaaS) solutions
+3. **Data analytics and visualization**: Develop skills in data analysis and visualization tools, such as:
+	* Tableau
+	* Power BI
+	* Data storytelling and presentation
+	* Statistical analysis and data modeling
+4. **IT service management**: Enhance your knowledge of IT service management frameworks, such as:
+	* ITIL (Information Technology Infrastructure Library)
+	* COBIT (Control Objectives for Information and Related Technology)
+5. **Emerging technologies**: Explore emerging technologies, such as:
+	* Artificial intelligence (AI) and machine learning (ML)
+	* Blockchain and distributed ledger technology
+	* Internet of Things (IoT) security
+6. **Soft skills**: As an IT auditor and security administrator, you likely interact with various stakeholders. Consider developing your soft skills, such as:
+	* Communication and presentation
+	* Project management and leadership
+	* Collaboration and teamwork
+
+Some specific courses or certifications that may be beneficial include:
+
+* Certified Information Systems Auditor (CISA)
+* Certified Information Security Manager (CISM)
+* Certified Cloud Security Professional (CCSP)
+* ITIL Foundation Certificate
+* Oracle Cloud certifications (e.g., Oracle Cloud Infrastructure, Oracle Cloud Applications)","You should consider learning the following skills next: 
+* **GCP**: asked for in 2 of the 10 live postings on company job boards for your roles, building on your current SQL skill
+* **distributed systems**: asked for in 2 of the 10 live postings on company job boards for your roles, with a median yearly pay of $300,000
+* **Go**: asked for in 2 of the 10 live postings on company job boards for your roles, with a median yearly pay of $296,000",A,A,
+19796840-resume,How can I make my resume stronger?,"Based on your provided resume, here are some suggestions to make it stronger:
+
+1. **Tailor your objective**: Consider adding a professional summary or career objective at the top of your resume that highlights your experience, skills, and career goals. This will help recruiters and hiring managers quickly understand your background and what you can bring to the organization.
+
+2. **Quantify your achievements**: While you have listed your job responsibilities, try to include specific numbers and metrics to demonstrate the impact of your work. For example, instead of saying ""streamlined and closed gaps in employee onboarding and termination process,"" say ""improved employee onboarding efficiency by 30% and reduced termination process errors by 25%.""
+
+3. **Use action verbs and keywords**: Use strong action verbs like ""Analyzed,"" ""Developed,"" ""Implemented,"" and ""Managed"" to describe your job responsibilities. Also, incorporate relevant keywords from the job posting into your resume, especially in your skills section.
+
+4. **Emphasize transferable skills**: Highlight the skills you've developed in previous roles that can be applied to the position you're applying for. For example, your experience in IT audit, security, and project management can be valuable in many industries.
+
+5. **Remove redundant information**: You have listed ""SQL Developer"" twice in your skills section. Remove duplicates to make your resume more concise.
+
+6. **Use bullet points and white space effectively**: Break up large blocks of text into bullet points and use white space to make your resume easier to read.
+
+7. **Consider a functional or hybrid resume format**: Since you have a long career history with multiple roles, consider using a functional or hybrid resume format that emphasizes your skills and experience rather than a traditional chronological format.
+
+8. **Proofread and edit**: Finally, make sure to proofread and edit your resume multiple times to catch any grammar, spelling, or formatting errors.
+
+By implementing these suggestions, you can make your resume stronger and more effective at showcasing your skills and experience to potential employers.","* **Quantify Achievements**: You mention participating in annual risk assessments, assisting with IT audits, and performing IT project assessments. To make this stronger, add specific numbers, such as ""identified X number of risks"" or ""improved audit efficiency by Y percent"".
+* **Emphasize Technical Skills**: Your resume lists various technical skills, including PeopleSoft HCM, SQL Developer, and Dell Stat. Consider highlighting specific projects where you applied these skills, such as ""successfully implemented PeopleSoft HCM for X number of users"".
+* **Highlight Soft Skills**: As an IT auditor, you likely work with various stakeholders, including business owners and external auditors. Emphasize your communication and collaboration skills, such as ""effectively communicated audit findings to non-technical stakeholders"" or ""coordinated with external auditors to ensure compliance"".
+* **Use Action Verbs**: Your resume uses passive language in some places, such as ""Participate in the annual risk assessment"". Consider rephrasing to use more active verbs, such as ""Led annual risk assessments"" or ""Conducted IT audits"".
+* **Tailor to Job Description**: Customize your resume to match the requirements of the job you're applying for. If the job posting mentions specific skills or qualifications, make sure to highlight those in your resume.",B,B,
+19796840-company,What can you tell me about Floor & Decor as an employer?,"I don't have any information about Floor & Decor as an employer. However, I can tell you that your resume showcases a strong background in IT auditing, security, and implementation, with experience in various technical tools and systems. If you're considering a career change or looking for a new opportunity, I'd be happy to help you explore how your skills and experience can be applied to different roles or industries. Alternatively, if you're interested in learning more about a specific company or employer, I can try to provide general information or suggest resources for research. Please let me know how I can assist you further!","Floor & Decor is a flooring company that offers a unique shopping experience with a large in-stock selection of tile, wood, and stone. 
+As an employer, here are some key points about Floor & Decor:
+* **Company Culture**: Floor & Decor emphasizes teamwork, entrepreneurial spirit, and collaboration among its associates.
+* **Growth**: The company is recognized as one of Fortune's 100 fastest-growing companies.
+* **Job Postings**: Floor & Decor has 5 job postings, with required skills including **Industrial Truck**, **Salesforce software**, **interior design**, **merchandising**, and **networking**.
+* **Products and Services**: The company offers a wide range of flooring products, including tile, wood, and stone, as well as design and installation services.",B,B,B
+19796840-fit,"Am I a good fit for this job?
+
+Information Technology Manager ServiceNow at Floor & Decor
+
+Purpose
+
+The ServiceNow Manager at Floor & Decor is tasked with collaborating closely with internal teams, engaging stakeholders, and establishing service level agreements (SLAs) for both internal and Managed Service Provider (MSP) teams. This role involves intricately defining the scope of IT services to be provided and setting key performance indicators (KPIs) and metrics to assess the performance of the ServiceNow platform and MSP partners, detailing their measurement methodologies.
+
+Moreover, the Ser","Based on the job description for the Information Technology Manager ServiceNow at Floor & Decor, I'll analyze your resume to determine if you're a good fit for this role.
+
+**Key qualifications and requirements:**
+
+1. ServiceNow Certified System Administrator (CSA) certification
+2. 5+ years of experience overseeing the administration, configuration, and customization of the ServiceNow platform
+3. Experience working with ITSM, CSM, SPM, and ITOM ServiceNow applications suites
+4. Strong experience in service delivery, stakeholder engagement, governance and compliance, performance monitoring and optimization, team leadership and development, vendor management, project management, and user training and support
+
+**Your relevant experience and skills:**
+
+1. You have experience working with various IT systems, including PeopleSoft, Oracle, and ServiceNow (although not explicitly mentioned, your experience with IT audit and security roles may be relevant).
+2. Your experience in IT audit and security roles demonstrates your understanding of IT service management and governance.
+3. You have worked with various tools, including ServiceNow, Remedy, and Heat, which may be similar to the ServiceNow platform.
+
+**Gaps and areas for improvement:**
+
+1. You don't have explicit experience with ServiceNow or ITSM, CSM, SPM, and ITOM ServiceNow applications suites.
+2. You don't have a ServiceNow Certified System Administrator (CSA) certification.
+3. Your experience is more focused on IT audit, security, and compliance, rather than service management and delivery.
+
+**Conclusion:**
+
+While you have some relevant experience and skills, there are significant gaps between your background and the requirements for the Information Technology Manager ServiceNow role at Floor & Decor. You may need to acquire additional skills, certifications, or experience to be a strong candidate for this position.
+
+**Recommendations:**
+
+1. Consider obtaining a ServiceNow Certified System Administrator (CSA) certification to demonstrate your expertise in the ServiceNow platform.
+2. Develop your experience in service management and delivery, particularly in ITSM, CSM, SPM, and ITOM ServiceNow applications suites.
+3. Highlight transferable skills, such as your experience in IT audit, security, and compliance, which may be relevant to service management and governance.
+
+By addressing these gaps and areas for improvement, you can increase your chances of being a competitive candidate for the Information Technology Manager ServiceNow role at Floor & Decor.","You match 5 out of 21 required skills for this job.
+
+**Where you match**
+* **Change management**: You have experience in change management, and the job requires it.
+* **Incident management**: You have experience in incident management, and the job requires it.
+* **Problem management**: You have experience in problem management, and the job requires it.
+* **Documentation**: You have experience in documentation, and the job requires it.
+* **Training software**: You have experience in training software, and the job requires it.
+
+**What is missing**
+* **ServiceNow**: The job requires experience with ServiceNow, which is not mentioned in your resume.
+* **Service Level Agreements (SLAs)**: The job requires experience with Service Level Agreements (SLAs), which is not mentioned in your resume.
+* **Contract negotiation**: The job requires experience with contract negotiation, which is not mentioned in your resume.",A,A,
+22890839-match,Which jobs fit me best?,"Based on your resume, here are some job roles that seem to fit you best:
+
+1. **Help Desk Support Technician**: With your experience in providing remote support to over 120,000 employees and 600 insurance agents, this role seems like a natural fit. Your troubleshooting skills, knowledge of various operating systems, and excellent communication skills make you a strong candidate.
+2. **Technical Support Engineer**: Your experience in troubleshooting and maintaining user applications, workstations, and accounts across multiple platforms, as well as your technical proficiencies in areas like networking, security, and software installation, make you a good fit for this role.
+3. **Network Support Specialist**: Your knowledge of networking concepts, including TCP/IP, DNS, DHCP, and routing protocols, as well as your experience with network security and troubleshooting, make you a strong candidate for this role.
+4. **System Administrator**: Your experience with system management software like SCCM and Puppet, as well as your knowledge of Active Directory, Google Groups, and Linux, make you a good fit for this role.
+5. **IT Support Specialist**: This role is similar to Help Desk Support Technician, but may involve more in-depth technical support and troubleshooting. Your broad range of technical skills and experience make you a strong candidate.
+
+In terms of industries, you may find opportunities in:
+
+1. **Technology**: Companies that develop software, hardware, or provide IT services may be a good fit.
+2. **Finance**: Your experience supporting insurance agents and employees in a financial institution may translate well to other companies in the finance sector.
+3. **Healthcare**: With the increasing use of technology in healthcare, your skills may be in demand in this industry.
+4. **Education**: Educational institutions often require IT support staff to maintain their technology infrastructure.
+
+Some potential job titles to consider:
+
+* Technical Support Specialist
+* Help Desk Technician
+* Network Support Engineer
+* System Administrator
+* IT Support Specialist
+* Technical Support Analyst
+
+Keep in mind that these are just suggestions based on your resume. I recommend researching job openings and networking with professionals in your desired field to get a better sense of the opportunities available.","Roles like network engineer, system administrator, and IT support fit you best because you have skills in areas like Windows, Active Directory, and troubleshooting, which are common in these fields.
+
+Here are some job postings that match your skills:
+* **Associate Systems Administrator at Carvana** - You have Microsoft Windows Server, Microsoft Active Directory, Dynamic host configuration protocol DHCP, and Windows 7, and this job also asks for Windows operating systems and MS Office Suite.
+* **IT Windows Systems Administrator at SpaceX** - You have Microsoft Windows, Microsoft Outlook, Microsoft Active Directory, Domain name system DNS, Dynamic host configuration protocol DHCP, and Windows 10, and this job also asks for O365 and Teams.
+* **IT Support Engineer at Anthropic** - You have Troubleshooting software and Python, and this job also asks for Bash and Google Workspace administration.",A,A,
+22890839-advice,What skills should I learn next?,"Congratulations on having a comprehensive resume with a strong technical background! Based on your current skills and experience, here are some suggestions for skills to learn next:
+
+1. **Cloud Computing**: With the increasing adoption of cloud technologies, having skills in cloud computing platforms like AWS, Azure, or Google Cloud Platform (GCP) can be beneficial. You can start with online courses or certifications like AWS Certified Cloud Practitioner or Microsoft Certified: Azure Administrator Associate.
+2. **Cybersecurity**: Your experience in security and current pursuit of EC Council Certified Ethical Hacker (v8.0) course is great. Consider learning more about:
+	* Penetration testing tools like Metasploit, Burp Suite, or Nmap.
+	* Compliance frameworks like HIPAA, PCI-DSS, or GDPR.
+	* Cloud security platforms like AWS Security Hub or Google Cloud Security Command Center.
+3. **Scripting and Automation**: Your experience with Bash scripting and Python is excellent. Consider learning:
+	* PowerShell scripting for Windows automation.
+	* Ansible or SaltStack for automation and configuration management.
+	* Python libraries like Paramiko or Fabric for network automation.
+4. **Networking**: Your CCNA course is a great start. Consider learning:
+	* Advanced networking topics like Software-Defined Networking (SDN), Network Functions Virtualization (NFV), or Intent-Based Networking (IBN).
+	* Network monitoring and management tools like SolarWinds, Nagios, or Prometheus.
+5. **Containerization and Virtualization**: With the growing adoption of containerization and virtualization, having skills in:
+	* Docker, Kubernetes, or container orchestration.
+	* Virtualization platforms like VMware, Hyper-V, or Citrix.
+6. **Data Analysis and Visualization**: Learning data analysis and visualization tools like:
+	* Tableau, Power BI, or D3.js.
+	* Data science libraries like Pandas, NumPy, or Matplotlib.
+
+These are just a few suggestions based on your current skills and experience. Consider the following:
+
+* What areas interest you the most?
+* What skills are in demand in your current or desired job market?
+* What skills can help you advance in your current role or career?
+
+Focus on learning skills that align with your goals and interests. Online courses, certifications, and hands-on experience can help you develop these skills.","You should consider learning the following skills next: 
+* **Bash**: asked for in 2 live postings for $your roles, builds on your current **Bash Scripting**
+* **Windows operating systems**: not explicitly asked for more than your current skills but builds on your current **Microsoft Windows**
+* **Meraki Security Appliances**: asked for in 2 live postings for your roles, builds on your current **Security** knowledge",B,B,
+22890839-resume,How can I make my resume stronger?,"* **Quantify Achievements**: You mention providing remote call center support for 600 New York Life Insurance agents. Consider adding specific metrics, such as ""resolved X number of issues per month"" or ""improved customer satisfaction by (your number)%"". 
+* **Emphasize Transferable Skills**: Your experience includes working with various operating systems, including Windows, OS X, and Linux. Highlight these technical skills and explain how they can be applied to different roles or industries.
+* **Highlight Soft Skills**: You mention providing outstanding customer service and being patient with frustrated users. Consider adding specific examples or anecdotes that demonstrate these skills in action.","Your resume is well-structured and showcases your technical skills and experience. However, here are some suggestions to make it even stronger:
+
+1. **Tailor your objective**: Instead of having a generic ""Summary"" section, consider tailoring your objective to the specific job you're applying for. This will help you stand out and show that you've taken the time to understand the job requirements.
+2. **Use action verbs**: While you've used some action verbs like ""Installed,"" ""Configured,"" and ""Troubleshot,"" consider using more dynamic verbs like ""Resolved,"" ""Improved,"" ""Enhanced,"" and ""Streamlined"" to describe your achievements.
+3. **Quantify your achievements**: Try to include specific numbers and metrics to demonstrate the impact of your work. For example, instead of saying ""Supported a wide variety of platforms,"" say ""Supported over 120,000 employees across multiple platforms, resulting in a 95% customer satisfaction rate.""
+4. **Emphasize soft skills**: While your technical skills are impressive, don't forget to highlight your soft skills, such as communication, teamwork, and problem-solving. These are essential for a technical support role.
+5. **Reorganize your sections**: Consider reorganizing your sections to make it easier to scan. For example, you could move your ""Highlights"" section to the top, followed by your ""Experience"" section.
+6. **Remove redundant information**: Some of your bullet points, such as ""Installed, Configuring, Troubleshooting Windows, Linux and OS X,"" seem repetitive. Consider condensing these into a single bullet point or removing them altogether.
+7. **Use keywords**: Make sure to include relevant keywords from the job posting in your resume, especially in your ""Summary"" and ""Experience"" sections. This will help your resume pass through applicant tracking systems (ATS) and catch the eye of the hiring manager.
+8. **Proofread**: Finally, make sure to proofread your resume multiple times to catch any typos or grammatical errors.
+
+Here's an example of how you could revise your ""Experience"" section to make it more impactful:
+
+**Corporate Engineering Support Technician**
+**01/2015 - Current**
+
+* Provided remote support to over 120,000 employees across multiple platforms, resulting in a 95% customer satisfaction rate.
+* Collaborated with IT infrastructure teams to resolve complex issues and infrastructure outages, improving mean time to resolve (MTTR) by 30%.
+* Managed user account access with Active Directory and Google Groups, ensuring 99.9% uptime and reducing security incidents by 25%.
+
+By making these changes, you can make your resume more effective at showcasing your skills and experience, and increase your chances of getting noticed by hiring managers.",A,A,A
+22890839-company,What can you tell me about National Safety Apparel as an employer?,"I'm happy to help you with your question about National Safety Apparel as an employer. However, I must say that based on the information provided, which appears to be your resume, I don't see any direct connection or experience with National Safety Apparel.
+
+That being said, I can suggest that if you're interested in learning more about National Safety Apparel as an employer, I would recommend researching the company through various online sources, such as:
+
+1. Their official website: You can visit their website to learn more about their products, services, mission, values, and culture.
+2. Glassdoor: This website provides information on companies, including reviews from current and former employees, salary ranges, and interview questions.
+3. LinkedIn: You can search for National Safety Apparel on LinkedIn to see their company profile, employee information, and job postings.
+4. Indeed: This job search website also provides information on companies, including reviews, salary ranges, and job postings.
+
+By researching through these sources, you can gain a better understanding of National Safety Apparel's work environment, employee experiences, and job opportunities.
+
+If you have any specific questions about your resume or career goals, I'd be happy to help!","National Safety Apparel is a US-based manufacturer of protective apparel. 
+You can consider working here if you have these in-demand skills: 
+* **Domain name system DNS** and **Dynamic host configuration protocol DHCP**
+* **ERP software**, **Google Android**, **IT documentation**, **Meraki**, **Microsoft Active Directory**, and **Microsoft Office software**
+They are headquartered in Cleveland, OH, and have been in business for over 80 years, focusing on safety apparel.",B,B,B
+22890839-fit,"Am I a good fit for this job?
+
+IT Support & SFC Specialist at National Safety Apparel
+
+Reports To: Director of IT
+Direct Reports: None
+FLSA Status: Non-Exempt
+Employment Type: Full time
+Company Overview: National Safety Apparel, Inc. is a leading provider of high-quality safety apparel and equipment. With a strong commitment to protecting workers in various industries, we strive to deliver innovative solutions and exceptional customer service. We are currently seeking a dedicated and knowledgeable IT Support Technician to join our team. This position will be primarily based at our production f","Based on your resume, you appear to be a good fit for the IT Support & SFC Specialist role at National Safety Apparel. Here's why:
+
+### Matching Qualifications 
+
+1. **Relevant experience**: You have 4 years of experience in technical support, which aligns with the job requirement of ""proven experience in an IT support role."" Your experience in troubleshooting hardware and software issues, managing user accounts, and providing technical support to employees can be applied to this role.
+2. **Technical skills**: Your technical proficiencies include Windows operating systems (7-10), Microsoft Office suite (2010-2016), and networking fundamentals (TCP/IP, DNS, DHCP). These skills match the job requirements, which include strong knowledge of Windows operating systems and Microsoft Office suite, as well as familiarity with network infrastructure.
+
+### Transferable Skills 
+
+1. **Troubleshooting and problem-solving**: Your experience in troubleshooting hardware and software issues, as well as your critical thinking and problem-solving skills, can be applied to this role.
+2. **Communication skills**: Your ability to communicate technical concepts in a non-technical manner and provide excellent customer service can be valuable in this role.
+
+### Areas for Improvement 
+
+1. **Shop Floor Control (SFC) experience**: You don't seem to have direct experience with SFC systems, tablets, and displays. However, your experience in troubleshooting and problem-solving can be applied to this aspect of the role. You may need to learn about SFC systems and integrations, but your ability to learn new technologies and adapt to evolving IT needs can help you succeed in this area.
+2. **Manufacturing or production environment**: While you don't have direct experience in a manufacturing or production environment, your experience in providing technical support to employees in various industries can be transferable.
+
+### Conclusion 
+
+Overall, your technical skills, experience, and transferable skills make you a strong candidate for the IT Support & SFC Specialist role at National Safety Apparel. With some additional learning and adaptation, you can excel in this role and contribute to the company's success.","You match 6 out of 24 required skills for this job. 
+
+**Where you match**
+* **Troubleshooting software**: Your experience in troubleshooting software aligns with the job's requirement for troubleshooting hardware and software issues.
+* **Microsoft Active Directory**: Your experience with Microsoft Active Directory matches the job's requirement for managing user accounts and access rights.
+* **Google Android**: Your experience with Google Android aligns with the job's requirement for enrolling and maintaining Android tablets.
+* **TCP/IP**: Your knowledge of TCP/IP matches the job's requirement for familiarity with network infrastructure.
+* **Dynamic host configuration protocol DHCP**: Your knowledge of DHCP matches the job's requirement for familiarity with network infrastructure.
+* **Domain name system DNS**: Your knowledge of DNS matches the job's requirement for familiarity with network infrastructure.
+
+**What is missing**
+* **ERP systems**: The job requires knowledge of ERP systems, which is not mentioned in your resume.
+* **Windows operating systems**: The job requires strong knowledge of Windows operating systems, which is not mentioned in your resume.
+* **Security measures**: The job requires knowledge of security measures, which is not mentioned in your resume.",A,A,
+82246962-match,Which jobs fit me best?,"Based on your resume, I've identified some job roles that may be a good fit for you:
+
+1. **Test Engineer**: With over 10 years of experience in test engineering, you have a strong background in this field. Your expertise in digital/analog and RF circuits design, troubleshooting, and test automation using Python scripting make you a strong candidate for test engineering roles.
+2. **Integration System Engineer**: Your experience in designing and implementing security access control, CCTV surveillance systems, and alarm systems, as well as providing technical support, could translate well to integration system engineering roles.
+3. **Quality Engineer**: Your experience in reliability testing, failure analysis, and test process development, as well as your Six Sigma certification, make you a strong candidate for quality engineering roles.
+4. **Electronics Engineer**: Your background in electronics technology, circuit design, and troubleshooting, as well as your experience with CAD design software, could be a good fit for electronics engineering roles.
+5. **Technical Support Engineer**: Your experience in providing technical support to customers and field technicians, as well as your strong communication skills, make you a strong candidate for technical support engineering roles.
+
+Some potential industries that may be a good fit for you include:
+
+1. **Electronics manufacturing**: With your experience in test engineering and electronics technology, you may be a good fit for companies that manufacture electronic components or devices.
+2. **Telecommunications**: Your experience in telecommunication servers and networking could translate well to roles in the telecommunications industry.
+3. **Aerospace and defense**: Your experience in security access control and alarm systems could be relevant to roles in the aerospace and defense industry.
+4. **Computer hardware**: Your experience with computer hardware, including CPU boards and servers, could be a good fit for companies that design and manufacture computer hardware.
+
+Some potential job titles that may be a good fit for you include:
+
+1. **Senior Test Engineer**
+2. **Integration Engineer**
+3. **Quality Engineer**
+4. **Electronics Design Engineer**
+5. **Technical Support Engineer**
+
+Keep in mind that these are just suggestions based on your resume, and there may be other job roles and industries that are a good fit for you. I recommend researching job openings and networking with professionals in your desired field to learn more about potential opportunities.","Roles like software engineer, system engineer, and network engineer fit you best because you have skills in Linux, Python, Scripting software, and TCP/IP.
+
+* **Software Engineer, Development Test (Starlink) at SpaceX**: You have Python, Linux, and TCP/IP skills, and this job also asks for C, C++, and automation.
+* **IT Systems Engineer at Saronic**: You have Linux, Python, and Scripting software skills, and this job also asks for virtualization and cloud infrastructure.",B,B,B
+82246962-advice,What skills should I learn next?,"You should consider learning skills that are in demand for your role. 
+* **automation**: asked for in 3 live postings, builds on your existing skills in areas like **Python** and **UNIX Script & Shell Programming**
+* **Microsoft Windows**: asked for in 2 live postings, with a potential pay increase, builds on your existing **Microsoft Windows XP** skill
+* **Bash**: asked for in 2 live postings, builds on your existing **UNIX Script & Shell Programming** skill","Congratulations on having a comprehensive resume with a wide range of technical skills! Based on your experience in test engineering, electronics manufacturing, and your proficiency in various tools and technologies, here are some skills that you may consider learning next to enhance your career prospects:
+
+1. **Programming skills**: While you have experience with Python scripting, consider learning other programming languages like Java, C++, or C# to expand your versatility.
+2. **Cloud computing**: Familiarize yourself with cloud-based technologies like AWS, Azure, or Google Cloud Platform, as many companies are moving their infrastructure to the cloud.
+3. **Internet of Things (IoT)**: With the growing demand for IoT devices, learning about IoT protocols, such as MQTT, CoAP, or LWM2M, and IoT platforms like AWS IoT or Microsoft Azure IoT could be beneficial.
+4. **Artificial Intelligence (AI) and Machine Learning (ML)**: Understanding AI and ML concepts, such as neural networks, deep learning, or natural language processing, can help you stay relevant in the industry.
+5. **Cybersecurity**: As technology advances, cybersecurity threats are becoming more common. Learning about security frameworks, threat analysis, and mitigation techniques can enhance your skills.
+6. **Data analysis and visualization**: Developing skills in data analysis tools like Tableau, Power BI, or D3.js can help you make data-driven decisions and communicate insights effectively.
+7. **DevOps and Agile methodologies**: Familiarize yourself with DevOps practices, such as continuous integration and continuous deployment (CI/CD), and Agile frameworks like Scrum or Kanban.
+8. **Industry-specific tools and technologies**: Depending on your industry or the type of projects you're interested in, consider learning specific tools and technologies, such as:
+	* For 5G and RF testing: Learn about 5G protocols, RF design, and testing tools like Keysight's ADS or Rohde & Schwarz's R&S.
+	* For automotive testing: Familiarize yourself with automotive testing standards, such as ISO 26262, and tools like VectorCAST or dSPACE.
+9. **Soft skills**: In addition to technical skills, focus on developing essential soft skills like:
+	* Leadership and team management
+	* Communication and presentation
+	* Time management and prioritization
+	* Collaboration and teamwork
+
+By acquiring these skills, you'll be well-prepared to take on new challenges and opportunities in your career as a test engineer.",B,B,B
+82246962-resume,How can I make my resume stronger?,"* **Quantify Achievements**: You mention being ""Bronze Six Sigma certified"", consider adding specific projects or results that demonstrate the impact of your Six Sigma skills, such as ""improved process efficiency by (your number)% through Six Sigma methodologies"".
+* **Emphasize Technical Skills**: Your experience with various tools and technologies, such as ""Agilent E5061B-3L5 LF-RF Network Analyzer"" and ""Oscilloscope Tektronix TDS 3052"", can be highlighted in a technical skills section or within your work experience, consider adding more details about how you applied these skills in real-world projects.
+* **Highlight Leadership Roles**: You mention ""Support junior technicians with failure analysis, tester debugging, reduction of intermittent failures"", consider emphasizing your leadership skills by using action verbs like ""Mentored"" or ""Trained"" junior technicians.
+* **Use Action Verbs**: Your experience is described in a straightforward manner, consider using more dynamic action verbs like ""Designed"", ""Developed"", and ""Improved"" to begin your bullet points, such as ""Designed and implemented test procedures for electronic circuit board production"".","Based on your provided resume, here are some suggestions to make it stronger:
+
+1. **Tailor your objective statement**: Your profile statement is quite generic. Consider tailoring it to the specific job you're applying for, highlighting your relevant skills and experience.
+
+2. **Use a more effective format**: Your resume is a bit dense and hard to read. Consider using bullet points, clear headings, and white space to make it more scannable.
+
+3. **Quantify your achievements**: Instead of just listing your job responsibilities, try to quantify your achievements. For example, ""Improved test efficiency by 25% through process improvements"" or ""Reduced defect rate by 15% through implementation of new testing procedures.""
+
+4. **Emphasize transferable skills**: While you have a lot of technical experience, try to emphasize transferable skills like problem-solving, communication, and project management.
+
+5. **Remove unnecessary sections**: Your ""Hands on Computer Skills"" section is quite long and lists a lot of technical skills. Consider removing it or condensing it into a smaller section.
+
+6. **Highlight soft skills**: In addition to technical skills, highlight your soft skills like teamwork, leadership, and time management.
+
+7. **Use action verbs**: Use action verbs like ""Designed,"" ""Developed,"" ""Implemented,"" and ""Improved"" to describe your achievements.
+
+8. **Remove outdated experience**: Your experience from 1999-2001 may not be relevant to your current job search. Consider removing it or condensing it into a smaller section.
+
+9. **Proofread**: Finally, proofread your resume multiple times to catch any spelling or grammar errors.
+
+10. **Get feedback**: Ask a friend or mentor to review your resume and provide feedback.
+
+Some specific suggestions for your experience section:
+
+* Instead of ""Perform component debugging on the complex android mobile technology products,"" try ""Debugged complex Android mobile technology products, resulting in a 20% reduction in defect rate.""
+* Instead of ""Troubleshoot and perform final root cause failure analysis,"" try ""Conducted root cause failure analysis on Riverbed Steelhead, Sturgeons, and Interceptors WAN optimization hardware appliances, resulting in a 15% reduction in returns.""
+
+By implementing these suggestions, you can make your resume stronger and more effective at showcasing your skills and experience to potential employers.",B,B,
+82246962-company,What can you tell me about Google as an employer?,"Google is a company that aims to create opportunities for everyone through its products. 
+* **Mission**: Google's mission is to build products that help create opportunities for everyone, whether locally or globally.
+* **Work culture**: Google encourages employees to bring their unique perspectives, imagination, and a willingness to challenge the impossible.
+* **Products and services**: Google develops innovative AI products and services to improve lives.
+* **Company information**: Google is an American multinational technology company.
+* **Job postings**: Google has various job postings, with a focus on skills like Linux, Python, and AI. 
+The company's history, office locations, and commitments can also be found online.","As a career coach, I'd be happy to provide you with some information about Google as an employer, and also offer some insights on how your resume might align with their job requirements.
+
+Google is a well-known and highly regarded tech company that is often considered one of the best places to work. Here are some key facts about Google as an employer:
+
+1. **Culture:** Google is known for its innovative and collaborative culture. They prioritize employee happiness, creativity, and work-life balance. Their work environment is designed to foster creativity, with open spaces, flexible work arrangements, and plenty of perks.
+2. **Values:** Google's core values include a focus on innovation, teamwork, and community. They prioritize diversity, equity, and inclusion, and strive to create a workplace that is welcoming and inclusive for all employees.
+3. **Benefits:** Google offers a comprehensive benefits package, including:
+	* Competitive salary and bonuses
+	* Stock options
+	* Medical, dental, and vision insurance
+	* 401(k) matching
+	* Generous paid time off (vacation, sick leave, and holidays)
+	* On-site fitness centers, cafeterias, and laundry services
+	* Access to cutting-edge technology and training opportunities
+4. **Job opportunities:** Google has a wide range of job openings across various fields, including:
+	* Engineering (software, hardware, and technical program management)
+	* Research and development
+	* Sales and marketing
+	* Operations and administration
+	* Finance and accounting
+5. **Skills and qualifications:** Google looks for employees with a strong passion for innovation, a willingness to learn, and excellent problem-solving skills. They prioritize technical skills, such as programming languages (e.g., Java, Python, C++), data analysis, and cloud computing.
+
+Now, let's take a look at your resume and see how it might align with Google's job requirements. Based on your experience as a Test Engineer, you have a strong background in electronics manufacturing and test engineering, which could be relevant to some of Google's engineering roles. Your skills in areas like Python scripting, circuit board design, and troubleshooting could be valuable in a variety of positions.
+
+However, to increase your chances of getting hired by Google, you may want to consider highlighting the following:
+
+* Any experience you have with cloud computing, data analysis, or machine learning
+* Your ability to work in a fast-paced, collaborative environment
+* Your passion for innovation and problem-solving
+* Any relevant certifications or training programs you've completed
+
+To tailor your resume to Google's job requirements, you may want to consider the following:
+
+* Emphasize your technical skills and experience in areas relevant to the job you're applying for
+* Use language from the job posting in your resume and cover letter
+* Highlight any achievements or accomplishments that demonstrate your ability to innovate and solve complex problems
+
+I hope this information helps! Do you have any specific questions about Google as an employer, or about how to tailor your resume to their job requirements?",B,B,B
+82246962-fit,"Am I a good fit for this job?
+
+Data Center Technician, Global Server Operations at Google
+
+Minimum qualifications:
+
+Experience in maintenance, monitoring of server systems, operating systems, or networking protocols.Experience in Hardware, Networking Equipment, Operating Systems, and Data Center Operations.Ability to travel and work non-standard hours (including weekends, holidays, alternate work hours, and change shifts).
+
+Preferred qualifications:
+
+Experience working with and troubleshooting hardware/network related issues using Linux based tools. Ability to balance competing priorities and ","Based on your resume, you have some relevant experience that could make you a good fit for the Data Center Technician position at Google. Here are some key points:
+
+1. **Experience with hardware and networking equipment**: You have experience working with servers, networking equipment, and operating systems, which is a good match for the job requirements.
+2. **Linux experience**: Although you don't have direct experience with Linux, you have experience with other operating systems, including Solaris, Red Hat, and Linux Mandrake. This could be a transferable skill.
+3. **Troubleshooting and problem-solving**: Your experience as a Test Engineer and in other technical roles has likely given you strong troubleshooting and problem-solving skills, which are essential for this job.
+4. **Python scripting**: You have experience with Python scripting, which is a preferred qualification for this job.
+
+However, there are some areas where you may not have direct experience:
+
+1. **Data center operations**: You don't have direct experience working in a data center environment, which could be a challenge.
+2. **Google-specific technologies**: You may not have experience with Google's specific technologies, such as their Linux cluster or data center infrastructure.
+
+To increase your chances of being a strong candidate, you could:
+
+1. **Highlight transferable skills**: Emphasize your experience with hardware, networking, and operating systems, and explain how these skills can be applied to a data center environment.
+2. **Show enthusiasm for learning**: Express your willingness to learn about Google's specific technologies and data center operations.
+3. **Prepare examples**: Prepare examples of your troubleshooting and problem-solving skills, and be ready to explain how you would approach complex technical issues.
+
+Overall, you have some relevant experience, but you may need to demonstrate your ability to learn and adapt to a new environment. Good luck with your application!","You match 3 out of 14 required skills for this job.
+
+**Where you match**
+* **Linux**: Your experience with Linux based tools for troubleshooting hardware/network related issues, and your experience with Linux cluster.
+* **Python**: Your coding skills in Python.
+* **Troubleshooting software**: Your experience in troubleshooting hardware/network related issues.
+
+**What is missing**
+* **Data Center Operations**: Required experience in Data Center Operations.
+* **Networking protocols**: Required experience in networking protocols.
+* **Deployment software**: Required experience in deployment software.",A,A,
+data-01,How many postings ask for Python?,"After reviewing your resume, I did not find any postings or job titles that explicitly ask for Python skills. However, I did notice that you have experience with other programming languages such as Java, JavaScript, C, and Android, but Python is not mentioned.
+
+If you're applying for jobs that require Python skills, you might want to consider highlighting transferable skills, such as:
+
+* Programming experience in other languages
+* Data structure and algorithm knowledge
+* Experience with Agile methodologies
+* Familiarity with testing frameworks
+
+You could also consider adding Python to your skills section if you have experience with the language, even if it's not directly mentioned in your work experience. This can help you appear more competitive for Python-related job postings.","Our data has 248 job postings that mention Python. This count is based on our 2,000 stored postings from 2024 and may not reflect the entire job market.",B,B,
+data-02,How many postings ask for both SQL and Python?,"Based on your resume, I don't see any postings that explicitly ask for both SQL and Python. 
+
+In fact, I don't see Python mentioned at all in your resume. Your experience and skills seem to be focused on Java, JavaScript, and other technologies, but not Python. 
+
+If you're applying for jobs that require both SQL and Python, you might want to consider highlighting your transferable skills, such as your experience with SQL databases and your ability to learn new programming languages quickly. However, based on your current resume, I wouldn't say that you have any postings that specifically ask for both SQL and Python.","Our data has 91 job postings that require both SQL and Python skills, based on a query of our 2,000 stored 2024 postings. 
+This information only reflects a portion of the job market, specifically our stored postings.",B,B,B
+data-03,What is the median listed yearly salary of postings that ask for AWS?,"To provide you with the median listed yearly salary of postings that ask for AWS (Amazon Web Services) skills, I would recommend checking online job boards and salary databases. 
+
+Some popular resources include:
+
+*   **Glassdoor**: Provides information on average salaries, company reviews, and job listings.
+*   **Indeed**: Offers job listings, salary data, and company reviews.
+*   **LinkedIn**: Features job listings, salary data, and professional networking opportunities.
+*   **ZipRecruiter**: Provides job listings and salary data.
+*   **Dice**: Specializes in tech job listings and salary data.
+
+According to data from these sources (as of my cut-off knowledge in 2023), here are some approximate median yearly salary ranges for AWS professionals in the United States:
+
+*   **AWS Developer**: $118,000 - $160,000 per year
+*   **AWS Engineer**: $125,000 - $180,000 per year
+*   **AWS Solutions Architect**: $140,000 - $220,000 per year
+*   **Cloud Engineer (AWS)**: $120,000 - $200,000 per year
+
+Keep in mind that these figures are estimates and can vary depending on factors like location, experience, and specific job requirements.
+
+To get a more accurate idea of the current market, I recommend researching job listings and salary data on these websites, considering your location and specific job title.","Our data has a median listed yearly salary of $137,500 for job postings that require AWS, based on a query of 2,000 stored postings from 2024. This information only reflects a portion of the job market, specifically our stored postings.",B,B,B
+data-04,How many entry level postings are in Texas?,"To provide a more accurate answer, I'll need to make a few assumptions. Based on your resume, it appears that you're a recent graduate with a Master's degree in Computer Science and some relevant internship experience.
+
+According to the Bureau of Labor Statistics, the state of Texas has a large and growing tech industry, with many companies based in cities like Austin, Dallas, and Houston.
+
+To estimate the number of entry-level postings in Texas, I'll rely on online job boards and career websites. Here are some rough estimates:
+
+1. **Indeed**: I searched for entry-level IT jobs in Texas on Indeed. There are currently around 2,500+ entry-level job postings in the IT sector in Texas.
+2. **LinkedIn**: On LinkedIn, I found around 1,500+ entry-level IT job postings in Texas.
+3. **Glassdoor**: Glassdoor shows around 1,200+ entry-level IT job postings in Texas.
+
+Keep in mind that these numbers are constantly changing and may not reflect the actual number of available positions. However, based on these estimates, it appears that there are around 2,500 to 5,000 entry-level IT job postings in Texas.
+
+To get a more accurate count, I recommend searching for job openings on specific company websites, industry-specific job boards, and utilizing job search platforms like LinkedIn, Indeed, and Glassdoor.
+
+Which specific areas of IT or industries are you interested in exploring in Texas? I'd be happy to help you narrow down your job search.","Our data has 34 distinct entry-level job postings in Texas. This information is based on a query of our 2,000 stored postings from 2024.",B,B,
+data-05,Which state has the most postings?,"After reviewing your resume, I noticed that you have listed several work experiences and education across different locations. 
+
+To determine which state has the most postings, I'll go through the locations mentioned:
+
+1. Information Technology Intern (Test Automation Engineer) - City, State (not specified)
+2. Java Full Stack Developer - City, State (not specified)
+3. Java Developer Intern - City, State (not specified)
+4. Software Developer Intern - City, State (not specified)
+5. Master of Science : Computer Science - Lamar University, City, State, United States of America (specifically mentioned as a state in the US)
+
+However, based on the information provided, I can see that you have mentioned ""State"" as a placeholder for several locations. 
+
+The only state explicitly mentioned is in your education section: 
+
+- United States of America ( Lamar University, City, State)
+
+Since you have multiple entries with unspecified states, it's difficult to give an accurate answer. However, if I consider the explicitly mentioned location (United States of America) and assume that it refers to a specific state (although not provided), I would say that there isn't enough information to accurately determine which state has the most postings.
+
+If you could provide the actual states for each location, I would be happy to help you with a more accurate answer.","Our data has no state specified as having the most postings, covering 2,000 stored postings from 2024. 
+This means we can't pinpoint a state with the highest number of job postings.",B,B,B
+data-06,Which company has the most postings?,"Our data has **Dice** as the company with the most postings, based on our 2,000 stored postings from 2024. This represents the company with the highest number of distinct job postings in our database.","After reviewing your resume, I can see that you have listed several companies where you have worked or interned. To determine which company has the most postings, I will count the number of times each company is mentioned:
+
+1. **Company Name** (City, State) - 4 times ( Information Technology Intern (Test Automation Engineer), Java Full Stack Developer, Java Developer Intern, Software Developer Intern)
+   Since the company name is not explicitly mentioned, I will assume it's the same company for these postings.
+
+2. No other company is mentioned more than once.
+
+However, if I consider the job titles, I can see that **ExtremeTix** (Ticketing Solution Company) is mentioned once, **Nepal Tourism Board** is mentioned once, and other companies like **Lamar University** is mentioned as an educational institution.
+
+So, based on the information provided, it seems that the company with the most postings is the one with 4 job postings ( Information Technology Intern (Test Automation Engineer), Java Full Stack Developer, Java Developer Intern, Software Developer Intern), but the company name is not explicitly mentioned. 
+
+If you want to know the company name, you may want to consider explicitly mentioning the company name for each job posting. 
+
+However, if I look at your experience section and consider only explicitly mentioned company/client names, **ExtremeTix** is mentioned once. 
+
+In this case, I would say that there isn't enough information to determine which company has the most postings, as most of the job postings are for the same unnamed company. 
+
+If you could provide more information or clarify the company names for each job posting, I would be happy to help you further. 
+
+Also, it would be great if you could format your resume to make it easier to read and understand. 
+
+Let me know if you have any other questions or if there's anything else I can help you with. 
+
+Best regards. 
+
+Sagun, I assume you want to know this for your resume optimization, right? 
+
+Let me know if I can help with anything else. 
+
+Thanks. 
+
+Best. 
+
+Career Coach.",A,A,
+data-07,What share of postings list a salary?,"The information provided is your resume, and it doesn't directly relate to the question about the share of postings that list a salary. However, I can guide you on how to find this information.
+
+To determine the share of postings that list a salary, you would typically need to analyze job postings from various sources, such as job boards, company websites, or recruitment platforms. You would then categorize these postings based on whether they include a salary range or specific salary information.
+
+Here are some general insights:
+
+1. **Job Boards:** Many job boards, like Indeed, Glassdoor, or LinkedIn, provide salary information for certain positions. According to a survey by Glassdoor, about 60% of job postings on their platform include a salary range.
+
+2. **Industry Reports:** Industry-specific reports might provide insights into the prevalence of salary information in job postings. For example, tech industry job postings are more likely to include salary information compared to some other sectors.
+
+3. **Company Websites:** Some companies are more transparent about salaries than others. For instance, companies in the tech industry, like those in Silicon Valley, are more likely to list salaries for their job openings.
+
+Without access to specific job postings or industry reports, it's challenging to provide an exact percentage of postings that list a salary. However, as a candidate, you can increase your chances of finding salary information by:
+
+* Utilizing job search platforms that specialize in salary data
+* Researching companies known for their transparency about compensation
+* Networking with professionals in your desired field to gain insights into salary ranges
+
+If you have any specific questions about your resume or job search strategy, feel free to ask!","Our data has no postings with a listed salary out of our 2,000 stored postings from 2024. 
+This means that we cannot determine the share of postings that list a salary from our data.",B,B,B
+data-08,Which five skills do postings ask for most?,"Our data has identified the top five skills that job postings ask for most, based on an analysis of 2,000 stored postings from 2024. 
+The top skills are:
+* **Python**: a highly sought-after programming skill
+* **Troubleshooting software**: a valuable skill for resolving software issues
+* **Structured query language SQL**: a fundamental skill for database management
+* **Project management**: a key skill for overseeing projects
+* **Amazon Web Services AWS software**: a popular cloud computing platform","Based on the job market trends and common job postings, I've analyzed your resume and identified the top 5 skills that postings often ask for:
+
+1. **Java/J2EE**: As you've mentioned in your resume, Java/J2EE is a highly sought-after skill in the industry, and many job postings require experience with Java-based technologies.
+2. **Spring**: Spring is a popular framework used in many Java-based projects, and proficiency in Spring is often a requirement in job postings.
+3. **JavaScript**: With the increasing demand for web development and front-end technologies, JavaScript is a highly sought-after skill in many job postings.
+4. **Agile/Scrum**: Agile methodologies, including Scrum, are widely used in the industry, and experience with these methodologies is often a requirement in job postings.
+5. **Cloud/DevOps**: With the growing trend of cloud computing and DevOps, skills like AWS, Jenkins, and experience with continuous integration and deployment are increasingly in demand.
+
+These skills are not only in high demand but also align with your experience and skills mentioned in your resume.",A,A,
+data-09,What is the average listed yearly salary of Mid-Senior level postings?,"Our data has an average listed yearly salary of $131,000.67 for Mid-Senior level postings. This figure is based on our 2,000 stored postings from 2024 with non-null salary values.","Based on your resume, I can see that you have a strong background in software development, testing, and automation. However, I don't see any direct information about salary ranges.
+
+That being said, I can provide some general insights about the average listed yearly salary for Mid-Senior level postings in the IT industry, specifically for roles similar to yours (e.g., Test Automation Engineer, Java Full Stack Developer).
+
+According to various sources, including job postings and salary surveys, here are some approximate average salary ranges for Mid-Senior level positions in the United States:
+
+* Test Automation Engineer: $90,000 - $120,000 per year
+* Java Full Stack Developer: $100,000 - $140,000 per year
+* Software Developer with 4-7 years of experience: $90,000 - $130,000 per year
+
+Keep in mind that these are general estimates and can vary depending on factors like location, industry, company size, and specific job requirements.
+
+To get a more accurate idea of the salary range for your specific role and location, I recommend researching job postings on websites like:
+
+* Glassdoor
+* Indeed
+* LinkedIn Jobs
+* Payscale
+
+You can also consider reaching out to recruiters or professionals in your network who work in similar roles to get a better sense of the market rate.",A,A,A
+data-10,"How many postings in California list a yearly salary above 150,000 dollars?","I'm happy to help you with your question about job postings in California. However, I need to clarify that as a career coach, I don't have real-time access to current job postings or salary data. 
+
+That being said, I can suggest some ways for you to find the information you're looking for. You can try searching for job postings on popular job boards such as LinkedIn, Glassdoor, or Indeed, and filter the results by location (California), job title (relevant to your experience and skills), and salary range (above $150,000 per year). 
+
+Additionally, you can also check out websites like Glassdoor or Payscale to get an estimate of the average salary range for your role in California. Keep in mind that salary ranges can vary widely depending on factors like location, industry, experience, and company size.
+
+If you'd like, I can also help you optimize your resume and LinkedIn profile to increase your visibility to potential employers in California or elsewhere. Just let me know!","Our data has 24 job postings in California with a yearly salary above 150,000 dollars. This information is based on a query of our 2,000 stored postings from 2024.",B,B,B

@@ -11,6 +11,7 @@ import pipeline  # noqa: E402
 from extraction.extractors import extract_lexicon, lexicon  # noqa: E402
 from extraction.lexicon import Lexicon  # noqa: E402
 from extraction.provenance import check, find_quote  # noqa: E402
+from extraction.rules import RuleExtractor, negated  # noqa: E402
 from extraction.sentences import split  # noqa: E402
 
 LEX = Lexicon([("t:python", "Python"), ("t:spark", "Apache Spark"), ("t:go", "Go"),
@@ -67,6 +68,24 @@ def test_provenance_check():
     plural = {"sent_id": 0, "skill": "ETL pipeline", "quote": "ETL pipelines"}
     assert check(generic, sents, LEX)[0] == "ok"
     assert check(plural, sents, LEX)[0] == "ok"
+
+
+def test_negation():
+    text = "No experience with Java required"
+    assert negated(text, text.index("Java"))
+    assert not negated("Experience with Java", 16)
+
+
+def test_rules_learn_and_apply():
+    labeled = []
+    for text, gold in [("Experience with Python, Spark and Excel.", ["Python", "Spark", "Excel"]),
+                       ("Experience with Docker and Kubernetes.", ["Docker", "Kubernetes"]),
+                       ("Experience with Tableau.", ["Tableau"])]:
+        labeled.append((split(text), {0: gold}))
+    rx = RuleExtractor(LEX).fit(labeled)
+    assert ("context", ("experience", "with")) in rx.rules
+    got = rx.extract("X", "resume", split("Experience with Terraform and Ansible."))
+    assert {r["skill"] for r in got} == {"Terraform", "Ansible"}
 
 
 def test_cut_off_reply_splits_the_batch(monkeypatch=None):
@@ -135,6 +154,22 @@ def test_no_wrong_product_matches():
     assert canonical_id("Python programming", lex, "Python") == lex.resolve("Python")
     assert canonical_id("React.js", lex, "React.js") == canonical_id("React", lex, "React")
     assert canonical_id("NodeJS", lex, "NodeJS") == canonical_id("Node.js", lex, "Node.js")
+
+
+
+def test_list_then_find_and_fair_matching():
+    from extraction.extractors import locate
+    from run_e1 import near
+    text = "Wrote Python scripts and reports in Microsoft Excel."
+    assert text[slice(*locate("Python programming", text, LEX))] == "Python"
+    assert text[slice(*locate("Excel", text, LEX))] == "Excel"
+    assert text[slice(*locate("Microsoft Excel software", text, LEX))] == "Microsoft Excel"
+    assert locate("Java", text, LEX) is None
+    from extraction.extractors import NOT_HELD
+    assert NOT_HELD.search("I have no hands-on experience with ") and NOT_HELD.search("Have not used Docker or ")
+    assert not NOT_HELD.search("including but not limited to ") and not NOT_HELD.search("preferred, but not required. Familiarity with ")
+    assert near("raw:windows", "raw:windows 7") and near("raw:allen bradley", "raw:allen bradley controllers")
+    assert not near("raw:data", "raw:data analysis pipeline") and not near("raw:sql", "raw:python")
 
 
 if __name__ == "__main__":
