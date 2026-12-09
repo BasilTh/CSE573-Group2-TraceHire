@@ -10,6 +10,9 @@ with a 95% bootstrap interval over resumes.
     graph       personalized PageRank on the skill graph: a random walk that starts
                 at the person's skills, steps skill -> document -> skill, and keeps
                 jumping back to the start. The test resume is left out of the graph.
+    lightgcn    LightGCN (CODE/lightgcn.py) trained on all postings and the resumes of four
+                of five folds; a test resume, from the fifth fold, is the mean of its skills'
+                vectors and gets the skills with the highest dot product.
 
 Also reported: the share of each method's 10 suggestions (nothing hidden) that
 O*NET flags as a hot technology.
@@ -30,7 +33,8 @@ import pipeline
 
 OUT = pipeline.SLICE.parent.parent / "EVALUATIONS" / "e3"
 K, RESTART, STEPS, SEED = 10, 0.15, 20, 573
-ARMS = ["popularity", "advisor", "graph"]
+ARMS = ["popularity", "advisor", "graph", "lightgcn"]
+FOLDS = 5
 
 
 def load(file):
@@ -67,6 +71,30 @@ def graph_advice(have, resume_row, A, skills, col):
     return ranked[:K]
 
 
+def lightgcn_models(resumes, file):
+    """For each resume, the LightGCN model trained without its fold: (skill vectors, skill index, names)."""
+    import lightgcn
+    docs = {}
+    for r in pipeline.skill_rows(file):
+        docs.setdefault((r["doc_type"], r["doc_id"]), set()).add(r["skill"])
+    ids = sorted(resumes)
+    np.random.default_rng(SEED).shuffle(ids)
+    models = {}
+    for f in range(FOLDS):
+        test = set(ids[f::FOLDS])
+        _, svec, _, si = lightgcn.train({k: v for k, v in docs.items() if not (k[0] == "resume" and k[1] in test)})
+        names = np.array(sorted(si, key=si.get))
+        models |= {rid: (svec, si, names) for rid in test}
+    return models
+
+
+def lightgcn_advice(have, model):
+    import lightgcn
+    svec, si, names = model
+    score = svec @ lightgcn.fold_in(have, svec, si)
+    return [s for s in names[np.argsort(-score, kind="stable")[:K + len(have)]] if s not in have][:K]
+
+
 def bootstrap(values):
     rng = np.random.default_rng(SEED)
     means = [rng.choice(values, len(values)).mean() for _ in range(2000)]
@@ -79,12 +107,15 @@ if __name__ == "__main__":
     resumes, A, skills, col, row, job_counts = load(file)
     popular = [s for s, _ in job_counts.most_common()]
     hot = {r["skill"] for r in pipeline.read("skills_vocab.csv") if r["hot"] == "Y"}
+    models = lightgcn_models(resumes, file)
 
     def advise(arm, have, rid):
         if arm == "popularity":
             return [s for s in popular if s not in have][:K]
         if arm == "advisor":
             return [s["skill"] for s in pipeline.skills_to_learn(have, k=K)]
+        if arm == "lightgcn":
+            return lightgcn_advice(have, models[rid])
         return graph_advice(have, row[("resume", rid)], A, skills, col)
 
     # A hidden skill can only come back if some other document has it, and a long list of
@@ -126,6 +157,6 @@ if __name__ == "__main__":
              "These are the same kind of target in every skills file, so this table is the one to compare across files.", ""] + head + onet_rows
     lines += ["", f"For scale: {len(hot & set(skills))} of the {len(skills)} skills in the graph are O*NET hot technologies "
               f"({len(hot & set(skills)) / len(skills):.2f}).",
-              "The graph method here is personalized PageRank. It stands in for the trained graph model (LightGCN), which is not built yet."]
+              f"graph is personalized PageRank; lightgcn is the trained graph model, with {FOLDS} folds over resumes so no test resume is in its training graph."]
     (OUT / f"results{suffix}.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))

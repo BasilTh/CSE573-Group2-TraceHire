@@ -10,6 +10,8 @@ canonical skills in each document, negated mentions excluded):
   3 llm_prov          LLM fills ontology slots and must quote its span
   4 llm_prov+rules    3 plus rules learned with 5-fold CV over the gold docs
   5 final             3 after the cleanup in extraction/clean.py (what skills_llm.csv holds)
+  6 llm_find          list, then find: 2's list, kept only where code finds the name in a sentence
+  7 final_find        6 after the same cleanup
   (rules_only is reported for reference)
 Also reports how often the plain LLM names skills that are not in the document,
 what the provenance check dropped, and Cohen's kappa where a second
@@ -34,7 +36,7 @@ from extraction.sentences import split
 
 K_FOLDS = 5
 OUT = config.EVAL / "e1"
-ARMS = ("lexicon", "llm_alone", "llm_prov", "final", "llm_prov+rules", "rules_only")
+ARMS = ("lexicon", "llm_alone", "llm_prov", "final", "llm_find", "final_find", "llm_prov+rules", "rules_only")
 N_GOLD = 50
 
 
@@ -76,6 +78,37 @@ def present(row, lex, doc_skill_ids, text_words, text_key):
     return any(in_text(n, text_words, text_key) for n in names)
 
 
+def name_words(cid):
+    """Words of a canonical skill's name, generic words and a plural s taken off."""
+    words = cid.split(":", 1)[-1].replace("-", " ").replace("/", " ").split()
+    return {w[:-1] if len(w) > 3 and w.endswith("s") else w for w in words if w not in GENERIC}
+
+
+def near(a, b):
+    """Fair match: the shorter name's words are all in the longer one and make up at least
+    half of it ("windows" and "windows 7"), so a longer or shorter name for one skill counts."""
+    small, big = sorted((name_words(a), name_words(b)), key=len)
+    return bool(small) and small <= big and 2 * len(small) >= len(big)
+
+
+def fair_counts(pred, gold):
+    """(predictions that match a gold skill, predictions, gold skills a prediction matches, gold skills)."""
+    return (sum(any(near(p, g) for g in gold) for p in pred), len(pred),
+            sum(any(near(g, p) for p in pred) for g in gold), len(gold))
+
+
+def fair_scores(per_doc, reps=1000):
+    """[(value, low, high)] for precision, recall and F1 from fair_counts, bootstrap over documents."""
+    def prf(d):
+        p = sum(x[0] for x in d) / max(sum(x[1] for x in d), 1)
+        r = sum(x[2] for x in d) / max(sum(x[3] for x in d), 1)
+        return p, r, 2 * p * r / (p + r) if p + r else 0.0
+    rng = random.Random(config.SEED)
+    draws = [prf([per_doc[rng.randrange(len(per_doc))] for _ in per_doc]) for _ in range(reps)]
+    ranked = [sorted(x[k] for x in draws) for k in range(3)]
+    return [(v, s[int(0.025 * reps)], s[int(0.975 * reps) - 1]) for v, s in zip(prf(per_doc), ranked)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", default="gold", help="folder under DATA/extracted with the arm outputs")
@@ -93,6 +126,10 @@ def main():
     extracted = {a: read_csv(src / f"{a}.csv") for a in ("lexicon", "llm_alone", "llm_prov")}
     extracted["final"] = clean([r for r in extracted["llm_prov"]
                                 if r["doc_id"] in docs and str(r.get("negated")) != "True"])
+    if (src / "llm_find.csv").exists():
+        extracted["llm_find"] = read_csv(src / "llm_find.csv")
+        extracted["final_find"] = clean([r for r in extracted["llm_find"]
+                                         if r["doc_id"] in docs and str(r.get("negated")) != "True"])
     preds = {a: skill_sets(rows) for a, rows in extracted.items()}
     models = sorted({r.get("model") for r in extracted["llm_prov"] if r.get("model")})
 
@@ -107,7 +144,7 @@ def main():
     preds["llm_prov+rules"] = {i: preds["llm_prov"][i] | preds["rules_only"][i] for i in docs}
 
     rows = []
-    for arm in ARMS:
+    for arm in [a for a in ARMS if a in preds]:
         for subset in ("all", "resume", "job"):
             ids = [i for i in docs if subset == "all" or docs[i]["doc_type"] == subset]
             if not ids:
@@ -122,7 +159,8 @@ def main():
 
     # Paired test: same resampled documents for both arms.
     pairs = []
-    for base, arm in (("llm_alone", "llm_prov"), ("llm_alone", "final"), ("final", "llm_prov+rules")):
+    for base, arm in [p for p in (("llm_alone", "llm_prov"), ("llm_alone", "final"), ("final", "llm_prov+rules"),
+                                    ("final", "final_find")) if p[1] in preds]:
         ids = list(docs)
         a = [counts(preds[base].get(i, set()), gold_sets[i]) for i in ids]
         b = [counts(preds[arm].get(i, set()), gold_sets[i]) for i in ids]
@@ -168,6 +206,14 @@ def main():
         lines.append(f"| {r['arm']} | {r['docs']} | {r['precision']:.2f} [{r['p_low']:.2f}, {r['p_high']:.2f}] "
                      f"| {r['recall']:.2f} [{r['r_low']:.2f}, {r['r_high']:.2f}] "
                      f"| {r['f1']:.2f} [{r['f1_low']:.2f}, {r['f1_high']:.2f}] |")
+    lines += ["", "## Fair matching (all documents)", "",
+              "The table above needs the exact same skill. Here a predicted and a gold skill also match when "
+              "the shorter name's words are all in the longer one and make up at least half of it "
+              "(gold \"Windows\" and predicted \"Windows 7\").", "",
+              "| Extractor | Precision | Recall | F1 |", "|---|---|---|---|"]
+    for arm in [a for a in ARMS if a in preds]:
+        fair = fair_scores([fair_counts(preds[arm].get(i, set()), gold_sets[i]) for i in docs])
+        lines.append(f"| {arm} | " + " | ".join(f"{v:.2f} [{lo:.2f}, {hi:.2f}]" for v, lo, hi in fair) + " |")
     lines += ["", "## Paired differences (all documents)", "",
               "Each bootstrap draw resamples the same documents for both extractors. "
               "p = share of draws where the second is not better.", "",

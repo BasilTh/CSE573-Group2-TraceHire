@@ -7,10 +7,6 @@ import pandas as pd
 
 RAW, OUT = "DATA/raw/", "DATA/slice/"
 
-# TODO (Bharat): grow this to the 15,000 posting slice, drop the titles that the
-# broad IT tag lets in by mistake (for example "Security Officer"), and take
-# names and contact details out of the resumes.
-
 tags = pd.read_csv(RAW + "linkedin/jobs/job_skills.csv").groupby("job_id").skill_abr.agg(set)
 tags = tags[tags.map(lambda t: bool(t & {"IT", "ENG"}))]
 

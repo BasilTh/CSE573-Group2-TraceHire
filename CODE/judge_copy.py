@@ -1,8 +1,11 @@
 """Makes an easy-to-label copy of the E2 judging sheet for one judge, and merges
 the filled copy back. The copy hides the other judge's column, so judging stays blind.
+The two judges are "llm" (an LLM judge; its labels are what E2 scores) and "human"
+(a person who marks a sample, to measure agreement with the LLM judge).
 
-    python CODE/judge_copy.py rishi                  # writes judging_rishi.xlsx with the pairs rishi has not judged yet
-    python CODE/judge_copy.py rishi --merge FILE     # FILE: the filled copy, as .xlsx or .csv
+    python CODE/judge_copy.py llm                    # writes judging_llm.xlsx with the pairs the LLM judge has not judged yet
+    python CODE/judge_copy.py human 50               # writes judging_human.xlsx with 50 random pairs for a person
+    python CODE/judge_copy.py llm --merge FILE       # FILE: the filled copy, as .xlsx or .csv (same for human)
 
 Open the .xlsx in Excel, Numbers or Google Sheets, put 1 (a reasonable fit) or 0
 in the "fit" column, and save or download it. Then run the --merge line.
@@ -22,11 +25,16 @@ WIDTHS = {"resume": 28, "resume_skills": 30, "resume_start": 40, "job_title": 34
           "location": 16, "fit": 6, "job_text": 60, "resume_id": 11, "job_id": 12}
 
 
-def make(judge):
+def make(judge, n=None):
     sheet = pd.read_csv(SHEET, dtype=str).fillna("")
     sheet = sheet[sheet[f"judge_{judge}"] == ""].copy()  # a rerun of E2 can add pairs; only those are left to judge
+    pool = SHEET.with_name("pool.csv")
+    if pool.exists():  # pairs that only older runs ranked do not count, so they are not asked for
+        sheet = sheet.merge(pd.read_csv(pool, dtype=str), on=["resume_id", "job_id"])
     if sheet.empty:
         sys.exit(f"{judge} has judged every pair in the sheet.")
+    if n:
+        sheet = sheet.sample(min(n, len(sheet)), random_state=573)
     texts = {r["resume_id"]: r["text"] for r in pipeline.read("resumes.csv")}
     sheet["resume"] = sheet.resume_title
     # The first lines after the title say what the person does, which helps when the title is vague.
@@ -71,6 +79,9 @@ def merge(judge, filled):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("rishi", "basil"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("llm", "human"):
         sys.exit(__doc__)
-    merge(sys.argv[1], sys.argv[3]) if "--merge" in sys.argv else make(sys.argv[1])
+    if "--merge" in sys.argv:
+        merge(sys.argv[1], sys.argv[3])
+    else:
+        make(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else None)

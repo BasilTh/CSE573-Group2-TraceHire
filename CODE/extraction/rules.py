@@ -81,7 +81,7 @@ def _apply_rule(rule, sentence):
 class RuleExtractor:
     def __init__(self, lexicon):
         self.lexicon = lexicon
-        self.rules = {}  # rule -> precision
+        self.rules = {}
 
     def fit(self, labeled):
         """labeled: list of (sentences, {sent_id: [gold skill strings]})."""

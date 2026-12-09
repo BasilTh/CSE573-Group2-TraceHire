@@ -1,0 +1,24 @@
+question_id,generated_sql,error,correct
+data-01,SELECT COUNT(DISTINCT job_id) FROM job_skills WHERE lower(skill) LIKE '%python%',,True
+data-02,"SELECT COUNT(DISTINCT job_id) 
+FROM postings 
+WHERE job_id IN (
+  SELECT job_id 
+  FROM job_skills 
+  WHERE lower(skill) LIKE '%sql%'
+) 
+AND job_id IN (
+  SELECT job_id 
+  FROM job_skills 
+  WHERE lower(skill) LIKE '%python%'
+)",,True
+data-03,SELECT median(salary) FROM postings WHERE job_id IN (SELECT job_id FROM job_skills WHERE lower(skill) LIKE '%aws%') AND salary IS NOT NULL,,True
+data-04,SELECT COUNT(DISTINCT job_id) FROM postings WHERE experience_level = 'Entry level' AND state = 'TX',,True
+data-05,SELECT state FROM postings GROUP BY state ORDER BY COUNT(DISTINCT job_id) DESC LIMIT 1,,False
+data-06,SELECT company_name FROM postings GROUP BY company_name ORDER BY COUNT(DISTINCT job_id) DESC LIMIT 1,,True
+data-07,"SELECT COUNT(DISTINCT job_id) / (SELECT COUNT(DISTINCT job_id) FROM postings) 
+FROM postings 
+WHERE salary IS NOT NULL;",,False
+data-08,SELECT skill FROM job_skills GROUP BY lower(skill) ORDER BY COUNT(DISTINCT job_id) DESC LIMIT 5,,True
+data-09,SELECT AVG(salary) FROM postings WHERE experience_level = 'Mid-Senior level' AND salary IS NOT NULL,,True
+data-10,SELECT COUNT(DISTINCT job_id) FROM postings WHERE state = 'CA' AND salary > 150000,,True

@@ -133,12 +133,16 @@ python CODE/run_e1.py                        # -> EVALUATIONS/e1/results.md
 | `lexicon` | the team's word matcher. Classical baseline. |
 | `llm_alone` | the LLM lists skills with no sentence and no quote |
 | `llm_prov` | ontology slots + provenance check |
+| `llm_find` | list, then find: the `llm_alone` list, and code keeps a name only where it is written in a sentence (`locate`). The chat reads new resumes and postings this way (`extract_final_find`). |
 | `llm_prov+rules` | plus rules, learned with 5-fold cross-validation so no document is scored by rules learned from it |
 
 `run_e1.py` reports precision, recall and F1 (overall, resumes, jobs) with 95% bootstrap intervals.
 It also reports how often the plain LLM names skills that appear nowhere in the document, what
 the provenance check dropped and how many of those drops were correct, and Cohen's kappa
 between two labelers.
+
+A second table, "Fair matching", also counts a match when the shorter skill name's words are all in
+the longer one and make up at least half of it (gold "Windows", predicted "Windows 7").
 
 ## Building the graph input
 

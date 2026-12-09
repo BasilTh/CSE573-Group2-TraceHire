@@ -27,7 +27,6 @@ def read_csv(path):
 
 
 def group_values(path, column):
-    # Group unique values by company_id.
     grouped = defaultdict(set)
 
     for row in read_csv(path):

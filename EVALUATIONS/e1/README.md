@@ -14,6 +14,8 @@ Same arms with Llama 3.1 8B (the model in the proposal): `results_llama31.md`.
 | **LLM + ontology slots + provenance check** | **0.65 [0.61, 0.68]** | 0.57 | **0.60 [0.57, 0.63]** |
 | ... + cleanup (what `skills_llm.csv` holds) | 0.65 | 0.57 | 0.61 [0.57, 0.64] |
 | ... + learned rules | 0.51 | 0.61 | 0.56 |
+| List, then find: the LLM lists, code finds the sentence | 0.65 [0.62, 0.69] | 0.62 | 0.63 [0.61, 0.66] |
+| ... + cleanup | 0.66 [0.63, 0.69] | 0.62 [0.58, 0.65] | 0.64 [0.61, 0.66] |
 
 Paired comparison (each bootstrap draw resamples the same documents for both extractors):
 
@@ -21,8 +23,30 @@ Paired comparison (each bootstrap draw resamples the same documents for both ext
 |---|---|---|---|
 | Provenance check vs plain LLM | +0.18 [+0.14, +0.21] | -0.08 [-0.12, -0.05] | **+0.06 [+0.02, +0.09]** |
 | Learned rules added vs final | -0.14 [-0.17, -0.12] | +0.04 [+0.02, +0.07] | -0.05 [-0.06, -0.04] |
+| List, then find (+ cleanup) vs final | +0.00 [-0.03, +0.05] | **+0.05 [+0.02, +0.09]** | **+0.03 [+0.01, +0.06]** |
 
 What it shows:
+- **Asking for a quote made the model list fewer skills.** "List, then find" lets the model only
+  list skills and has code look for each name in the sentences; a name written nowhere is dropped,
+  so the rule "no sentence, no skill" still holds. Recall rises from 0.57 to 0.62 at the same
+  precision (paired: recall +0.05 [+0.02, +0.09], F1 +0.03 [+0.01, +0.06]).
+  The chat uses it for new resumes and postings. `skills_llm.csv`, and so E2 and E3, still hold the
+  provenance-check skills.
+- **Other ways to raise recall cost too much precision** (list then find, before cleanup: precision 0.65,
+  recall 0.62, F1 0.63). These were tried on the same 50 documents, so none of them is an unbiased test:
+
+  | Variant | Precision | Recall | F1 |
+  |---|---|---|---|
+  | Prompt adds "use the words the text uses" | 0.59 | 0.61 | 0.60 |
+  | Prompt adds three examples of plain work skills | 0.50 | 0.72 | 0.59 |
+  | Both prompt changes | 0.44 | 0.71 | 0.54 |
+  | 4 sentences per request instead of 8 | 0.61 | 0.63 | 0.62 |
+  | Find step also accepts reworded names within a short window | 0.57 | 0.63 | 0.60 |
+  | Provenance check and list then find together (either one) | 0.57 | 0.71 | 0.63 |
+- **Fair matching.** The tables need the exact same skill, so gold "Windows" and predicted
+  "Windows 7" count as a miss. Counting a match when the shorter name's words are all in the longer
+  one (and make up at least half of it), list then find scores precision 0.77, recall 0.74, F1 0.75
+  (`results_scout.md`, "Fair matching").
 - **The provenance check makes the LLM's skills much more trustworthy.** Precision rises from
   0.47 to 0.65. F1 rises from 0.55 to 0.60. The separate intervals overlap a little, but the
   paired test, which compares both extractors on the same documents, puts the F1 gain at
@@ -53,7 +77,7 @@ that have second labels. That is "fair" agreement: deciding what counts as a ski
 (for example, whether "vendor management" or "RFP" is a skill). `DATA/gold/notes.md` lists the
 cases we settled together.
 
-Skill names are matched through the O*NET list with a few alias fixes
+Skill names are matched through the O*NET list with alias fixes
 (generic acronyms such as "AI" no longer map to a product; React.js and React share one ID).
 
 Reproduce:
